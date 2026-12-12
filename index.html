@@ -680,7 +680,7 @@
       <div class="form-card">
         <div class="kicker">CONTACT &amp; APPLY</div>
         <h2 class="sec-title">클래스 · 파트너 · 입점 신청</h2>
-        <p class="sec-sub">아래 내용을 남겨주시면 현재 상황에 맞춰 가장 빠른 시작 방법을 안내해 드립니다. 작성하신 내용은 이 기기에 임시 저장되며, 접수는 아래 <strong>공구·협찬 신청폼</strong>이나 인스타그램 DM(<a href="https://www.instagram.com/loveji.momo" target="_blank" rel="noopener" style="color:inherit; font-weight:700; text-decoration:underline;">@loveji.momo</a>)으로 보내주세요.</p>
+        <p class="sec-sub">아래 내용을 남겨주시면 현재 상황에 맞춰 가장 빠른 시작 방법을 안내해 드립니다. 보내주신 내용은 <strong>바로 접수</strong>되며, 작성 중인 내용은 이 기기에 임시 저장됩니다. 급하신 분은 인스타그램 DM(<a href="https://www.instagram.com/loveji.momo" target="_blank" rel="noopener" style="color:inherit; font-weight:700; text-decoration:underline;">@loveji.momo</a>)도 확인합니다.</p>
 
         <div class="form-grid">
           <div>
@@ -711,7 +711,7 @@
         </div>
 
         <div class="cta-group" style="margin-top:16px;">
-          <button class="btn btn-rose" type="button" onclick="saveInquiry()">신청 내용 저장하기</button>
+          <button class="btn btn-rose" type="button" id="c-submit" onclick="submitInquiry()">상담 신청 접수하기</button>
           <a class="btn btn-ghost" href="https://tinyurl.com/26z5krlq" target="_blank" rel="noopener">공구·협찬 신청폼 바로가기</a>
         </div>
         <div class="save-msg" id="c-msg"></div>
@@ -756,14 +756,73 @@
       }
     }
 
-    function saveInquiry() {
-      FORM_KEYS.forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) localStorage.setItem("atelier_" + id, el.value);
+    /* 상담 신청 접수: 구글 폼(러브지모모 홈페이지 상담신청)으로 전송 */
+    const INQUIRY_ENDPOINT =
+      "https://docs.google.com/forms/d/e/1FAIpQLSfecInoK-OyQUbGP59p6bBcCbn69zmYFmwI5TfS8m2_6N4aJw/formResponse";
+    const INQUIRY_ENTRY = {
+      "c-name": "entry.1980121021",
+      "c-insta": "entry.2091812095",
+      "c-topic": "entry.1861298042",
+      "c-phone": "entry.1796015177",
+      "c-memo": "entry.532453616",
+    };
+
+    function showMsg(text, isError) {
+      const msg = document.getElementById("c-msg");
+      msg.textContent = text;
+      msg.style.color = isError ? "#B3261E" : "var(--rose)";
+    }
+
+    function submitInquiry() {
+      const btn = document.getElementById("c-submit");
+      const val = (id) => (document.getElementById(id).value || "").trim();
+      const name = val("c-name");
+      const phone = val("c-phone");
+      const phoneDigits = phone.replace(/[^0-9]/g, "");
+
+      FORM_KEYS.forEach((id) => localStorage.setItem("atelier_" + id, val(id)));
+
+      if (!name) {
+        showMsg("이름(또는 브랜드명)을 입력해 주세요.", true);
+        document.getElementById("c-name").focus();
+        return;
+      }
+      if (phoneDigits.length < 9) {
+        showMsg("연락 가능한 번호를 정확히 남겨주세요. (예: 010-0000-0000)", true);
+        document.getElementById("c-phone").focus();
+        return;
+      }
+      if (btn.disabled) return;
+
+      const body = new FormData();
+      Object.keys(INQUIRY_ENTRY).forEach((id) => {
+        body.append(INQUIRY_ENTRY[id], val(id));
       });
-      const name = (document.getElementById("c-name").value || "신청자").trim();
-      document.getElementById("c-msg").textContent =
-        name + "님의 신청 내용이 이 기기에 저장됐어요. 위의 '공구·협찬 신청폼 바로가기'로 접수하시거나 인스타그램 @loveji.momo 로 DM 주세요.";
+      body.append("fvv", "1");
+      body.append("pageHistory", "0");
+
+      btn.disabled = true;
+      btn.textContent = "접수 중...";
+      showMsg("", false);
+
+      fetch(INQUIRY_ENDPOINT, {
+        method: "POST",
+        mode: "no-cors",
+        body: body,
+      })
+        .then(() => {
+          btn.textContent = "접수 완료 ✓";
+          showMsg("접수가 완료되었습니다! 확인 후 빠르게 연락드릴게요.", false);
+          FORM_KEYS.forEach((id) => localStorage.removeItem("atelier_" + id));
+        })
+        .catch(() => {
+          btn.disabled = false;
+          btn.textContent = "상담 신청 접수하기";
+          showMsg(
+            "접수 중 문제가 생겼어요. 잠시 후 다시 시도하시거나 인스타그램 @loveji.momo 로 DM 주세요.",
+            true
+          );
+        });
     }
   </script>
 </body>
