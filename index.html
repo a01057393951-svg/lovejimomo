@@ -85,12 +85,12 @@
     .logo-wrap {
       display: flex;
       align-items: center;
-      gap: 10px;
-      min-width: 0;
+      gap: 8px;
+      flex-shrink: 0;
     }
     .logo-wrap img {
-      width: 32px;
-      height: 32px;
+      width: 28px;
+      height: 28px;
       border-radius: 50%;
       border: 1px solid var(--gold);
       flex-shrink: 0;
@@ -98,25 +98,30 @@
     .logo-text {
       font-family: "Bodoni Moda", "Hahmlet", serif;
       font-weight: 700;
-      font-size: 15px;
-      letter-spacing: 0.08em;
+      font-size: 13.5px;
+      letter-spacing: 0.04em;
       white-space: nowrap;
     }
     .menu {
       display: flex;
-      gap: 6px;
+      gap: 4px;
       overflow-x: auto;
       scrollbar-width: none;
       min-width: 0;
     }
     .menu::-webkit-scrollbar { display: none; }
     .menu a {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--muted);
-      padding: 6px 11px;
+      padding: 5px 8px;
       border-radius: 999px;
       white-space: nowrap;
+    }
+    @media (min-width: 780px) {
+      .logo-text { font-size: 15px; letter-spacing: 0.08em; }
+      .menu { gap: 6px; }
+      .menu a { font-size: 13px; padding: 6px 11px; }
     }
     .menu a:hover { background: var(--sand); color: var(--ink); }
 
