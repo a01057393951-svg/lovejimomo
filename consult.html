@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>원앤온리클래스 5월 1기 | 원앤온컴퍼니 강윤지 이사</title>
-  <meta name="description" content="1인 셀러를 공구 마스터로, 공구 마스터를 사업가로. 꽁꽁 숨겨두고 혼자만 알고 싶은 원앤온리클래스, 2027년 5월 1기 선착순 20명. 원앤온컴퍼니 강윤지 이사의 593+ 브랜드 소싱 DB·6단계 무직원 자동화·1:1 밀착 코칭." />
+  <meta name="description" content="매달 직원 월급 없이, 한 번 세팅하면 24시간 일하는 자동화 직원. 1인 셀러를 공구 마스터로, 공구 마스터를 사업가로 — 원앤온리클래스 2027년 5월 1기 선착순 20명. 593+ 브랜드 소싱 DB·6단계 무직원 자동화·1:1 밀착 코칭, 원앤온컴퍼니 강윤지 이사." />
   <link rel="icon" href="assets/logo.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="원앤온리클래스 5월 1기 | 원앤온컴퍼니 강윤지 이사" />
-  <meta property="og:description" content="1인 셀러를 공구 마스터로, 공구 마스터를 사업가로. 2027년 5월 1기 선착순 20명 · 사전 1:1 무료 상담." />
+  <meta property="og:description" content="매달 직원 월급 없이, 한 번 세팅하면 24시간 일하는 자동화 직원. 2027년 5월 1기 선착순 20명 · 사전 1:1 무료 상담." />
   <meta property="og:image" content="https://a01057393951-svg.github.io/lovejimomo/assets/hero_black.jpg?v=3" />
   <meta property="og:url" content="https://a01057393951-svg.github.io/lovejimomo/consult.html" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -169,6 +169,12 @@
       color: #FFF;
       text-wrap: balance;
     }
+    h2.sec-h .gold-txt {
+      background: linear-gradient(168deg, #FBEEC2 0%, #E3C46B 46%, #C2985A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
     .sec-sub {
       margin: 0 0 34px;
       color: var(--text-sub);
@@ -176,6 +182,7 @@
       line-height: 1.8;
       max-width: 40em;
     }
+    .sec-sub b { color: var(--gold-pale); font-weight: 700; }
     section.sec { padding: clamp(58px, 9vw, 104px) 0; scroll-margin-top: 72px; }
     section.sec + section.sec { border-top: 1px solid var(--line); }
 
@@ -650,6 +657,163 @@
     .pipe h4 span { color: var(--gold-pale); }
     .pipe p { font-size: 13.5px; line-height: 1.78; color: var(--text-sub); margin: 0; }
 
+    /* automated staff card */
+    .staff {
+      position: relative;
+      margin: 26px 0 0;
+      padding: 22px 20px;
+      border: 1px solid var(--line-gold);
+      border-radius: 4px;
+      background:
+        radial-gradient(120% 130% at 92% 0%, rgba(212, 175, 55, 0.13) 0%, rgba(212, 175, 55, 0.03) 46%, transparent 70%),
+        var(--bg-deep);
+      display: grid;
+      gap: 18px;
+    }
+    .staff-tag {
+      display: inline-block;
+      font-family: "Bodoni Moda", serif;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.26em;
+      color: var(--gold);
+      border: 1px solid var(--line-gold);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 0 0 12px;
+    }
+    .staff h3 {
+      font-family: "Hahmlet", serif;
+      font-weight: 700;
+      font-size: clamp(20px, 2.7vw, 26px);
+      line-height: 1.42;
+      letter-spacing: -0.03em;
+      color: #FFF;
+      margin: 0 0 8px;
+      text-wrap: balance;
+    }
+    .staff h3 em {
+      font-style: normal;
+      background: linear-gradient(168deg, #FBEEC2 0%, #E3C46B 48%, #C2985A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .staff-meta { font-size: 12px; color: var(--text-mute); margin: 0; letter-spacing: 0.01em; }
+    .staff-rows { display: grid; }
+    .staff-row {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 12px;
+      align-items: baseline;
+      padding: 11px 0;
+      border-top: 1px solid var(--line);
+    }
+    .staff-row:first-child { border-top: 0; padding-top: 0; }
+    .staff-row b {
+      font-family: "Hahmlet", serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-pale);
+      letter-spacing: 0.02em;
+    }
+    .staff-row span { font-size: 13px; line-height: 1.7; color: var(--text-sub); }
+
+    /* system price */
+    .sys-price {
+      display: grid;
+      gap: 3px;
+      margin: 0 0 16px;
+      padding: 14px 16px 15px;
+      border: 1px solid var(--line-gold);
+      border-radius: 4px;
+      background: rgba(212, 175, 55, 0.07);
+    }
+    .sys-price-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--gold-pale);
+      line-height: 1.5;
+    }
+    .sys-price-num {
+      font-family: "Bodoni Moda", "Hahmlet", serif;
+      font-size: clamp(30px, 4.4vw, 36px);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: #FFF;
+    }
+    .sys-price-num small {
+      font-family: "Hahmlet", serif;
+      font-size: 14px;
+      font-weight: 700;
+      margin-left: 4px;
+      color: var(--gold-pale);
+    }
+    .sys-price-note { font-size: 11.5px; color: var(--text-mute); line-height: 1.55; }
+
+    /* price framing: staff cost vs system */
+    .compare { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 12px 0 0; }
+    .cmp {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 20px 18px 18px;
+      background: var(--surface-2);
+    }
+    .cmp-old { border-color: rgba(255, 255, 255, 0.12); }
+    .cmp-new {
+      border-color: var(--line-gold);
+      background:
+        radial-gradient(120% 130% at 92% 0%, rgba(212, 175, 55, 0.14) 0%, rgba(212, 175, 55, 0.03) 46%, transparent 70%),
+        var(--bg-deep);
+    }
+    .cmp-tag {
+      display: inline-block;
+      font-family: "Bodoni Moda", serif;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      color: var(--text-mute);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 0 0 14px;
+    }
+    .cmp-new .cmp-tag { color: var(--gold); border-color: var(--line-gold); }
+    .cmp-num {
+      display: block;
+      font-family: "Hahmlet", "Bodoni Moda", serif;
+      font-weight: 700;
+      font-size: clamp(22px, 3.2vw, 28px);
+      line-height: 1.3;
+      letter-spacing: -0.03em;
+      color: #FFF;
+      margin: 0 0 5px;
+      word-break: keep-all;
+    }
+    .cmp-new .cmp-num { color: var(--gold-pale); }
+    .cmp-sub { font-size: 11.5px; color: var(--text-mute); margin: 0 0 14px; line-height: 1.6; }
+    .cmp ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+    .cmp li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.6; color: var(--text-sub); }
+    .cmp li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 8px;
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.18);
+    }
+    .cmp-new li::before { background: var(--gold); opacity: 0.85; }
+    .cmp-note { margin: 14px 0 0; font-size: 11.5px; color: var(--text-mute); line-height: 1.7; }
+    .cmp-note b { color: var(--gold-pale); font-weight: 700; }
+    @media (min-width: 760px) {
+      .compare { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .cmp { padding: 24px 22px 22px; }
+      .cmp li { font-size: 13.5px; }
+    }
+
     /* system → class bridge */
     .bridge {
       position: relative;
@@ -725,6 +889,9 @@
       .bridge-main { grid-column: 1; }
       .bridge-act { grid-column: 2; }
       .bridge .btn { width: auto; font-size: 14.5px; padding: 17px 20px; }
+      .staff { grid-template-columns: 0.92fr 1.08fr; align-items: start; gap: 36px; margin-top: 34px; padding: 30px 32px; }
+      .staff-row { padding: 12px 0; }
+      .staff-row span { font-size: 13.5px; }
     }
 
     /* ---------- curriculum ---------- */
@@ -1047,8 +1214,22 @@
     <section class="sec" id="system">
       <div class="wrap">
         <p class="kicker">The System</p>
-        <h2 class="sec-h">복잡한 운영은 빼고,<br />수익이 쌓이는 시스템만 남겼습니다.</h2>
-        <p class="sec-sub">소싱부터 일정·링크·정산까지, 1인 셀러도 회사처럼 굴러가는 3단계 자동화. 아래 세 흐름이 6개 핵심 단계를 대신 돌립니다.</p>
+        <h2 class="sec-h">매달 직원 월급 없이,<br />한 번 세팅하면 24시간 일하는 <span class="gold-txt">자동화 직원</span>.</h2>
+        <p class="sec-sub">직원을 한 명 더 뽑는 대신, 시스템을 한 번 세팅했습니다. 593+ 검증 브랜드 소싱부터 6단계 진행, 일일·마감 정산, 세금계산서까지 — <b>자동화 직원이 옆에서 보조하듯</b> 멈춤 없이 굴러갑니다.</p>
+
+        <div class="staff">
+          <div class="staff-head">
+            <span class="staff-tag">AUTO STAFF</span>
+            <h3>월급 0원,<br /><em>24시간 대기하는 직원 1명.</em></h3>
+            <p class="staff-meta">퇴근 없음 · 야근 수당 없음 · 한 번 세팅하면 계속</p>
+          </div>
+          <div class="staff-rows">
+            <div class="staff-row"><b>소싱</b><span>593+ 검증 브랜드 DB에서 내 계정에 맞는 상품과 셀러를 매칭합니다.</span></div>
+            <div class="staff-row"><b>진행</b><span>신청서 접수 → 승인 → 샘플 → 송장 → 공구 링크까지 6단계를 자동으로 보냅니다.</span></div>
+            <div class="staff-row"><b>정산</b><span>일일 정산서부터 마감 집계·세금계산서까지 계산해 정해진 시간에 발송합니다.</span></div>
+            <div class="staff-row"><b>보조</b><span>다음 공구 일정과 숫자를 정리해 둡니다. 대표님은 판단만 하면 됩니다.</span></div>
+          </div>
+        </div>
 
         <div class="sys-flow">
           <article class="sys-card">
@@ -1107,18 +1288,54 @@
           </article>
         </div>
 
+        <div class="sys-sub-h">
+          <h3>직원을 한 명 더 뽑을까, 시스템을 살까</h3>
+          <p>매달 나가는 월급과 한 번의 구축 비용. 숫자로 나란히 놓으면 답이 보입니다.</p>
+        </div>
+
+        <div class="compare">
+          <article class="cmp cmp-old">
+            <span class="cmp-tag">EMPLOYEE</span>
+            <b class="cmp-num">매달 월급 · 연 3,000만 원~</b>
+            <p class="cmp-sub">월 250만 원 직원 기준 · 4대보험·교육비 별도</p>
+            <ul>
+              <li>월급이 매달 나갑니다</li>
+              <li>교육하고 관리하는 시간이 대표님 몫</li>
+              <li>퇴사하면 다시 뽑고 다시 교육</li>
+              <li>야근·휴가·인사 업무까지</li>
+            </ul>
+          </article>
+          <article class="cmp cmp-new">
+            <span class="cmp-tag">AUTO STAFF</span>
+            <b class="cmp-num">구축 1회 · 499만 원</b>
+            <p class="cmp-sub">인플즈 올인원 공구 자동화 시스템</p>
+            <ul>
+              <li>24시간 멈추지 않고 돌아갑니다</li>
+              <li>593+ 브랜드 소싱부터 6단계 진행까지</li>
+              <li>일일·마감 정산·세금계산서까지 자동</li>
+              <li>퇴사도, 재교육도 없습니다</li>
+            </ul>
+          </article>
+        </div>
+        <p class="cmp-note">직원 1명 1년 인건비의 약 <b>6분의 1</b>. <b>두 달 치 월급보다 적은 금액</b>으로, 24시간 대표님을 보조하는 직원을 들이는 셈입니다.</p>
+
         <div class="bridge">
           <div class="bridge-main">
             <p class="kicker">System → Your Account</p>
-            <h3>이 시스템, 혼자 <em>처음부터</em> 만들지 마세요.</h3>
-            <p class="b-p">593+ 브랜드 DB도, 6단계 자동화도 여기서 수년에 걸쳐 만든 자산입니다. <b>5월 1기에서는 이 시스템을 그대로 복제해 내 계정에 세팅합니다.</b> 소싱부터 정산까지, 첫 공구를 띄우는 순간까지 함께 갑니다.</p>
+            <h3>직원 월급 대신,<br /><em>한 번의 세팅.</em></h3>
+            <p class="b-p">593+ 브랜드 DB도, 6단계 자동화도 여기서 수년에 걸쳐 만든 자산입니다. 5월 1기에서는 <b>인플즈 올인원 공구 자동화 시스템을 그대로 세팅해 내 계정에 이식합니다.</b> 매달 월급을 주는 대신, 한 번 구매로 자동화 직원을 들이고 6단계 운영 시스템을 내 것으로 가져가는 셈입니다.</p>
             <ul>
-              <li>내 계정에 맞춘 <b>593+ 브랜드 소싱 DB</b> 세팅</li>
-              <li>신청서·샘플·송장·정산 <b>6단계 자동화</b> 세팅</li>
-              <li>첫 공구 론칭 → 일일·마감 정산까지 <b>1:1 동행</b></li>
+              <li>인플즈 올인원 공구 자동화 시스템 <b>499만 원</b> · 내 계정 맞춤 구축</li>
+              <li>593+ 브랜드 소싱 DB · 6단계 진행·정산 자동화 그대로 이식</li>
+              <li>5월 1기 1:1 동행 — 첫 공구 론칭부터 다건 운영까지</li>
             </ul>
           </div>
           <div class="bridge-act">
+            <div class="sys-price">
+              <span class="sys-price-label">인플즈 올인원 공구 자동화 시스템</span>
+              <span class="sys-price-num">499<small>만 원</small></span>
+              <span class="sys-price-note">한 번 구축 · 직원 월급 0원 · 24시간 운영</span>
+            </div>
             <a class="btn btn-gold btn-2line" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 이 시스템으로 시작하기<br>5월 1기 1:1 상담</a>
             <p class="bridge-note">선착순 20명 한정 · 상담은 무료이며, 상담 전 결제는 없습니다.</p>
           </div>
@@ -1144,7 +1361,7 @@
             <span class="no">02 · SYSTEM</span>
             <span class="metric">6단계</span>
             <h3>무직원 풀자동화</h3>
-            <p>신청서 접수부터 샘플 감사 메일, 승인 안내, 송장, 일일 정산, 마감 정산까지. 6단계가 시트에서 자동으로 돌아갑니다. 직원 없이도 공구는 굴러갑니다.</p>
+            <p>신청서 접수부터 샘플 감사 메일, 승인 안내, 송장, 일일 정산, 마감 정산까지. 6단계가 시트에서 자동으로 돌아갑니다. 직원 월급 없이도 공구는 굴러갑니다.</p>
           </article>
           <article class="weapon">
             <span class="no">03 · COACHING</span>
@@ -1218,7 +1435,11 @@
           </details>
           <details>
             <summary><span class="q">직원이 없는데 혼자 운영할 수 있나요?</span><span class="mark" aria-hidden="true"></span></summary>
-            <p class="a">6단계 자동화가 그 답입니다. 신청서·샘플·송장·정산이 시트에서 자동으로 돌아갑니다.</p>
+            <p class="a">6단계 자동화가 그 답입니다. 신청서·샘플·송장·정산이 시트에서 자동으로 돌아가, 직원 월급 없이 자동화 직원이 대표님을 보조합니다.</p>
+          </details>
+          <details>
+            <summary><span class="q">인플즈 시스템 499만 원에는 무엇이 들어 있나요?</span><span class="mark" aria-hidden="true"></span></summary>
+            <p class="a">인플즈 올인원 공구 자동화 시스템 구축과 593+ 브랜드 소싱 DB·6단계 진행·일일/마감 정산·세금계산서 자동화 세팅, 그리고 5월 1기 1:1 동행(첫 공구 론칭 → 다건 운영)이 포함됩니다. 세부 조건은 1:1 상담에서 확인해 주세요.</p>
           </details>
           <details>
             <summary><span class="q">상담을 신청하면 바로 결제해야 하나요?</span><span class="mark" aria-hidden="true"></span></summary>
