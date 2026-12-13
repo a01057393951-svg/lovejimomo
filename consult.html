@@ -3,261 +3,625 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>1:1 상담 | 러브지모모 · 원앤온리클래스</title>
-  <meta name="description" content="공동구매, 꼭 직접 다 팔아야 할까요? 공구 중개부터 1인 셀러 수익화까지 나에게 맞는 시작 방법을 1:1로 안내합니다. 2027년 5월 1기 모집 · 선착순 20명 · 사전 1:1 무료 상담." />
+  <title>원앤온리클래스 5월 1기 | 원앤온컴퍼니 강윤지 이사</title>
+  <meta name="description" content="1인 셀러를 공구 마스터로, 공구 마스터를 사업가로. 꽁꽁 숨겨두고 혼자만 알고 싶은 원앤온리클래스, 2027년 5월 1기 선착순 20명. 원앤온컴퍼니 강윤지 이사의 593+ 브랜드 소싱 DB·14단계 무직원 자동화·1:1 밀착 코칭." />
   <link rel="icon" href="assets/logo.png" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="1:1 상담 | 러브지모모 · 원앤온리클래스" />
-  <meta property="og:description" content="팔로워가 없어도, 재고 없이도 시작할 수 있습니다. 나에게 맞는 공구 시작 방법을 1:1로 안내합니다." />
-  <meta property="og:image" content="https://a01057393951-svg.github.io/lovejimomo/assets/logo.png" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:title" content="원앤온리클래스 5월 1기 | 원앤온컴퍼니 강윤지 이사" />
+  <meta property="og:description" content="1인 셀러를 공구 마스터로, 공구 마스터를 사업가로. 2027년 5월 1기 선착순 20명 · 사전 1:1 무료 상담." />
+  <meta property="og:image" content="https://a01057393951-svg.github.io/lovejimomo/assets/hero_black.jpg" />
+  <meta property="og:url" content="https://a01057393951-svg.github.io/lovejimomo/consult.html" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600;700&family=Hahmlet:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700&family=Hahmlet:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
-      --bg: #FBF8F3;
-      --surface: #FFFFFF;
-      --ink: #1E1815;
-      --body: #3B312B;
-      --muted: #4E423A;
-      --line: #E6DBD0;
-      --rose: #8E303F;
-      --rose-soft: #F7EAEB;
-      --gold: #C2985A;
-      --gold-text: #8C682C;
+      --bg: #12100E;
+      --bg-deep: #0C0A08;
+      --surface: #1E1A17;
+      --surface-2: #17130F;
+      --gold: #D4AF37;
+      --gold-soft: #C2985A;
+      --gold-pale: #F2DCA4;
+      --accent: #FF7A00;
+      --text: #FFFFFF;
+      --text-sub: #D1C7BD;
+      --text-mute: #9C8F84;
+      --line: rgba(255, 255, 255, 0.09);
+      --line-gold: rgba(212, 175, 55, 0.26);
+      --max: 1080px;
     }
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
       background: var(--bg);
-      color: var(--ink);
+      color: var(--text);
       font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 16px;
-      line-height: 1.75;
+      line-height: 1.7;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: calc(30px + env(safe-area-inset-bottom));
+      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+      word-break: keep-all;
     }
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
+    ::selection { background: rgba(212, 175, 55, 0.28); }
 
-    /* Header */
-    .header {
+    .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+
+    /* ---------- header ---------- */
+    .head {
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: rgba(251, 248, 243, 0.94);
-      backdrop-filter: blur(12px);
+      z-index: 50;
+      background: rgba(18, 16, 14, 0.82);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
     }
-    .header-inner {
-      max-width: 900px;
+    .head-in {
+      max-width: var(--max);
       margin: 0 auto;
-      padding: 12px 20px;
+      padding: 11px 22px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      gap: 14px;
+      min-height: 62px;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 1;
-      min-width: 0;
-    }
-    .brand img {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .mark {
+      width: 32px; height: 32px;
       flex-shrink: 0;
-    }
-    .brand span {
+      border-radius: 50%;
+      border: 1px solid var(--line-gold);
+      display: grid;
+      place-items: center;
       font-family: "Bodoni Moda", serif;
       font-weight: 700;
-      font-size: 13.5px;
-      letter-spacing: 0.03em;
+      font-size: 11px;
+      letter-spacing: 0.02em;
+      color: var(--gold-pale);
+      background: radial-gradient(circle at 30% 20%, rgba(212,175,55,0.22), rgba(212,175,55,0.02) 70%);
+    }
+    .brand-txt { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+    .brand-txt b {
+      font-family: "Bodoni Moda", serif;
+      font-size: 12.5px;
+      letter-spacing: 0.16em;
+      font-weight: 600;
+      color: #FFF;
       white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 2px;
-      flex-shrink: 0;
+    .brand-txt span {
+      font-size: 9.5px;
+      letter-spacing: 0.2em;
+      color: var(--text-mute);
+      white-space: nowrap;
     }
+    .nav { display: none; margin-left: auto; gap: 24px; align-items: center; }
     .nav a {
       font-size: 13px;
-      font-weight: 700;
-      color: var(--muted);
-      padding: 5px 7px;
+      font-weight: 600;
+      color: var(--text-sub);
+      letter-spacing: 0.01em;
+      transition: color 0.16s ease;
       white-space: nowrap;
     }
-    .nav a:hover { color: var(--rose); }
-    @media (max-width: 380px) {
-      .header-inner { padding: 12px 14px; gap: 8px; }
-      .brand span { font-size: 12px; letter-spacing: 0; }
-      .nav a { font-size: 12.2px; padding: 5px 5px; }
-    }
-    @media (min-width: 720px) {
-      .brand img { width: 30px; height: 30px; }
-      .brand span { font-size: 15.5px; letter-spacing: 0.07em; }
-      .nav { gap: 8px; }
-      .nav a { font-size: 14px; padding: 6px 9px; }
-    }
-
-    .wrap {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 50px 0 42px;
-      border-bottom: 1px solid var(--line);
-    }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+    .nav a:hover { color: var(--gold-pale); }
+    .head-cta {
+      margin-left: auto;
+      flex-shrink: 0;
       font-size: 12.5px;
       font-weight: 700;
-      letter-spacing: 0.01em;
-      color: var(--rose);
-      background: var(--rose-soft);
+      padding: 9px 14px;
       border-radius: 999px;
-      padding: 7px 15px;
-      margin-bottom: 22px;
+      border: 1px solid var(--line-gold);
+      color: var(--gold-pale);
+      background: rgba(212, 175, 55, 0.07);
+      white-space: nowrap;
     }
-    .badge::before {
-      content: "";
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--gold);
-      flex-shrink: 0;
+    .head-cta:hover { background: rgba(212, 175, 55, 0.16); }
+    @media (min-width: 900px) {
+      .head-in { padding: 12px 26px; min-height: 70px; gap: 30px; }
+      .mark { width: 36px; height: 36px; font-size: 12px; }
+      .brand-txt b { font-size: 13.5px; }
+      .nav { display: flex; gap: 26px; }
+      .head-cta { margin-left: 0; font-size: 13px; padding: 10px 18px; }
     }
-    .hero h1 {
-      font-family: "Hahmlet", serif;
+
+    /* ---------- shared type ---------- */
+    .kicker {
+      font-family: "Bodoni Moda", serif;
+      font-size: 10.5px;
       font-weight: 600;
-      font-size: 29px;
-      line-height: 1.42;
-      letter-spacing: -0.02em;
-      margin: 0 0 18px;
-      max-width: 16em;
-      word-break: keep-all;
-    }
-    .hero p {
-      margin: 0 0 30px;
-      color: var(--body);
-      font-size: 16.5px;
-      font-weight: 500;
-      max-width: 33em;
-      word-break: keep-all;
-    }
-    .cta-row {
+      letter-spacing: 0.32em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin: 0 0 14px;
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
       gap: 10px;
     }
+    .kicker::before {
+      content: "";
+      width: 22px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.7;
+      flex-shrink: 0;
+    }
+    h2.sec-h {
+      font-family: "Hahmlet", serif;
+      font-weight: 700;
+      font-size: clamp(26px, 4.4vw, 42px);
+      line-height: 1.38;
+      letter-spacing: -0.025em;
+      margin: 0 0 16px;
+      color: #FFF;
+    }
+    .sec-sub {
+      margin: 0 0 34px;
+      color: var(--text-sub);
+      font-size: 15px;
+      line-height: 1.8;
+      max-width: 40em;
+    }
+    section.sec { padding: clamp(58px, 9vw, 104px) 0; }
+    section.sec + section.sec { border-top: 1px solid var(--line); }
+
+    /* ---------- buttons ---------- */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 14px 22px;
-      border-radius: 10px;
-      font-size: 15.5px;
-      font-weight: 700;
+      gap: 8px;
+      padding: 16px 24px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: opacity 0.15s ease;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+      text-align: center;
     }
-    .btn:hover { opacity: 0.88; }
-    .btn-rose { background: var(--rose); color: #FFFFFF; }
-    .btn-line { background: transparent; color: var(--ink); border-color: #CFC0B2; }
-    @media (min-width: 720px) {
-      .hero { padding: 74px 0 58px; }
-      .hero h1 { font-size: 39px; margin-bottom: 22px; }
-      .hero p { font-size: 18px; }
-      .badge { font-size: 13.5px; padding: 8px 17px; margin-bottom: 26px; }
-      .btn { font-size: 16px; padding: 15px 26px; }
+    .btn-gold {
+      background: linear-gradient(135deg, #F0D890 0%, #D9B453 46%, #B8912B 100%);
+      color: #171208;
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.22);
     }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(212, 175, 55, 0.3); }
+    .btn-ghost {
+      border-color: rgba(255, 255, 255, 0.18);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .btn-ghost:hover { border-color: var(--line-gold); background: rgba(212, 175, 55, 0.08); }
 
-    /* Sections */
-    section.sec { padding: 46px 0 6px; }
-    .kicker {
-      font-family: "Bodoni Moda", serif;
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      color: var(--gold-text);
-      text-transform: uppercase;
-      margin-bottom: 10px;
+    /* ---------- hero ---------- */
+    .hero { position: relative; overflow: hidden; padding: clamp(26px, 4.6vw, 46px) 0 0; }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -18%;
+      right: -22%;
+      width: 72vw;
+      height: 72vw;
+      max-width: 900px;
+      max-height: 900px;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.13) 0%, rgba(212, 175, 55, 0.04) 42%, transparent 68%);
+      pointer-events: none;
     }
-    .sec h2 {
-      font-family: "Hahmlet", serif;
-      font-weight: 600;
-      font-size: 24px;
-      line-height: 1.45;
-      letter-spacing: -0.01em;
-      margin: 0 0 22px;
-      word-break: keep-all;
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: -10%;
+      bottom: 4%;
+      width: 46vw;
+      height: 46vw;
+      max-width: 560px;
+      max-height: 560px;
+      background: radial-gradient(circle, rgba(255, 122, 0, 0.07) 0%, transparent 66%);
+      pointer-events: none;
     }
-    @media (min-width: 720px) {
-      section.sec { padding: 62px 0 8px; }
-      .sec h2 { font-size: 28px; margin-bottom: 28px; }
-    }
-
-    /* What we do */
-    .work-grid {
+    .hero-grid {
+      position: relative;
+      z-index: 1;
       display: grid;
       grid-template-columns: 1fr;
-      gap: 0;
+      grid-template-areas: "head" "visual" "cta";
+      gap: 2px;
+      align-items: center;
     }
-    .work {
-      padding: 22px 0;
-      border-top: 1px solid var(--line);
+    .hero-head { grid-area: head; min-width: 0; }
+    .hero-visual { grid-area: visual; min-width: 0; }
+    .hero-cta-block { grid-area: cta; min-width: 0; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--gold-pale);
+      border: 1px solid var(--line-gold);
+      background: rgba(212, 175, 55, 0.07);
+      border-radius: 999px;
+      padding: 7px 14px;
+      margin: 0 0 22px;
     }
-    .work:last-child { border-bottom: 1px solid var(--line); }
-    .work-num {
+    .badge i {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.16);
+      flex-shrink: 0;
+    }
+    .slogan {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--text-sub);
+      margin: 0 0 16px;
+      line-height: 1.65;
+    }
+    .slogan b { color: var(--gold-pale); font-weight: 700; }
+    .hero-title {
+      font-family: "Hahmlet", serif;
+      font-weight: 700;
+      margin: 0 0 22px;
+      letter-spacing: -0.045em;
+      line-height: 1;
+    }
+    .hero-title .l1 {
+      display: block;
+      font-size: clamp(35px, 8.6vw, 74px);
+      color: #FFF;
+      letter-spacing: -0.05em;
+    }
+    .hero-title .l2 {
+      display: block;
+      font-size: clamp(46px, 11.6vw, 98px);
+      letter-spacing: -0.05em;
+      background: linear-gradient(168deg, #FBEEC2 0%, #E3C46B 38%, #C2985A 68%, #9C7A2A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      padding-bottom: 0.06em;
+    }
+    .hero-en {
       font-family: "Bodoni Moda", serif;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--gold-text);
-      margin-bottom: 6px;
+      font-size: 9.5px;
+      letter-spacing: 0.3em;
+      color: var(--text-mute);
+      margin: 0 0 18px;
     }
-    .work h3 {
-      margin: 0 0 7px;
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      color: var(--ink);
-      word-break: keep-all;
+    .hero-lead {
+      font-family: "Hahmlet", serif;
+      font-weight: 600;
+      font-size: clamp(16px, 2.1vw, 20px);
+      line-height: 1.7;
+      color: #F4EEE7;
+      margin: 0 0 12px;
+      letter-spacing: -0.015em;
+      max-width: 26em;
     }
-    .work p {
+    .hero-lead em { font-style: normal; color: var(--gold-pale); }
+    .hero-sub {
+      font-size: 14.5px;
+      color: var(--text-sub);
+      margin: 0 0 26px;
+      max-width: 30em;
+      line-height: 1.75;
+    }
+    .hero-visual { position: relative; margin: 4px 0 22px; }
+    .hero-photo {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      margin-left: auto;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 2px;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 4%;
+      mix-blend-mode: screen;
+      filter: contrast(1.04) saturate(1.03);
+    }
+    .hero-photo::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 26%;
+      background: linear-gradient(180deg, rgba(18, 16, 14, 0) 0%, rgba(18, 16, 14, 0.85) 78%, var(--bg) 100%);
+      pointer-events: none;
+    }
+    .hero-frame {
+      position: absolute;
+      inset: 14px -12px -12px 14px;
+      border-right: 1px solid var(--line-gold);
+      border-bottom: 1px solid var(--line-gold);
+      pointer-events: none;
+    }
+    .hero-cta { display: grid; gap: 10px; margin: 0 0 14px; }
+    .hero-cta .btn { width: 100%; }
+    .hero-note {
+      font-size: 12px;
+      color: var(--text-mute);
       margin: 0;
-      font-size: 16px;
-      color: var(--body);
-      word-break: keep-all;
+      letter-spacing: 0.01em;
     }
-    @media (min-width: 720px) {
-      .work-grid {
-        grid-template-columns: 1fr 1fr;
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+        grid-template-areas: "head visual" "cta visual";
+        grid-template-rows: auto auto;
         column-gap: 48px;
+        row-gap: 26px;
+        align-items: center;
       }
-      .work { padding: 26px 0; }
-      .work h3 { font-size: 19px; }
-      .work p { font-size: 16.5px; }
-      .work:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+      .hero-visual { margin: 0; }
+      .hero-photo { max-width: none; aspect-ratio: 3 / 4; }
+      .hero-cta { display: flex; flex-wrap: wrap; }
+      .hero-cta .btn { width: auto; }
+      .hero-title { margin-bottom: 18px; }
     }
 
-    /* FAQ */
+    /* stats */
+    .stats {
+      position: relative;
+      z-index: 1;
+      margin-top: clamp(30px, 5vw, 54px);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .stats-in {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+    .stat {
+      padding: 20px 6px 19px;
+      text-align: center;
+      border-right: 1px solid var(--line);
+    }
+    .stat:last-child { border-right: 0; }
+    .stat b {
+      display: block;
+      font-family: "Bodoni Moda", serif;
+      font-weight: 600;
+      font-size: clamp(23px, 4.2vw, 34px);
+      line-height: 1.2;
+      color: var(--gold-pale);
+      letter-spacing: -0.01em;
+    }
+    .stat span {
+      display: block;
+      font-size: 10.5px;
+      letter-spacing: 0.04em;
+      color: var(--text-mute);
+      margin-top: 4px;
+      line-height: 1.5;
+    }
+    @media (min-width: 760px) {
+      .stat { padding: 28px 10px; }
+      .stat span { font-size: 12px; }
+    }
+
+    /* ---------- instructor ---------- */
+    .inst-grid { display: grid; grid-template-columns: 1fr; gap: 30px; align-items: center; }
+    .inst-photo {
+      position: relative;
+      border-radius: 2px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      aspect-ratio: 4 / 5;
+      max-width: 460px;
+    }
+    .inst-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+    .inst-photo::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 42%;
+      background: linear-gradient(180deg, rgba(12, 10, 8, 0) 0%, rgba(12, 10, 8, 0.78) 62%, rgba(12, 10, 8, 0.94) 100%);
+    }
+    .inst-cap {
+      position: absolute;
+      z-index: 2;
+      left: 20px;
+      right: 20px;
+      bottom: 18px;
+    }
+    .inst-cap b {
+      display: block;
+      font-family: "Hahmlet", serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFF;
+      letter-spacing: -0.01em;
+    }
+    .inst-cap span {
+      display: block;
+      font-family: "Bodoni Moda", serif;
+      font-size: 9.5px;
+      letter-spacing: 0.24em;
+      color: var(--gold-pale);
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+    .inst-body h2 { margin-bottom: 20px; }
+    .inst-p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: var(--text-sub);
+      margin: 0 0 14px;
+      padding-left: 16px;
+      border-left: 2px solid rgba(212, 175, 55, 0.34);
+    }
+    .inst-p b { color: #FFF; font-weight: 700; }
+    .inst-quote {
+      font-family: "Hahmlet", serif;
+      font-size: clamp(16px, 2vw, 19px);
+      font-weight: 600;
+      line-height: 1.7;
+      color: var(--gold-pale);
+      margin: 24px 0 22px;
+      letter-spacing: -0.015em;
+    }
+    .inst-sign {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+    .inst-sign b { font-family: "Hahmlet", serif; font-size: 17px; color: #FFF; }
+    .inst-sign span { font-size: 12px; color: var(--text-mute); letter-spacing: 0.02em; }
+    @media (min-width: 900px) {
+      .inst-grid { grid-template-columns: 0.8fr 1.2fr; gap: 56px; }
+      .inst-photo { max-width: none; }
+      .inst-p { font-size: 15.5px; }
+    }
+
+    /* ---------- weapons ---------- */
+    .weapons { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .weapon {
+      position: relative;
+      background: linear-gradient(175deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 28px 24px 26px;
+      overflow: hidden;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .weapon::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+    .weapon:hover { border-color: var(--line-gold); transform: translateY(-3px); }
+    .weapon:hover::before { opacity: 1; }
+    .weapon .no {
+      font-family: "Bodoni Moda", serif;
+      font-size: 10.5px;
+      letter-spacing: 0.28em;
+      color: var(--text-mute);
+      display: block;
+      margin-bottom: 18px;
+    }
+    .weapon .metric {
+      font-family: "Hahmlet", serif;
+      font-weight: 700;
+      font-size: clamp(30px, 4.4vw, 38px);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--gold-pale);
+      display: block;
+      margin-bottom: 8px;
+    }
+    .weapon h3 {
+      font-family: "Hahmlet", serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #FFF;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+      line-height: 1.45;
+    }
+    .weapon p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: var(--text-sub);
+      margin: 0;
+    }
+    @media (min-width: 880px) {
+      .weapons { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .weapon { padding: 34px 28px 30px; }
+      .weapon p { font-size: 14.5px; }
+    }
+
+    /* ---------- curriculum ---------- */
+    .steps { display: grid; grid-template-columns: 1fr; }
+    .step {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 16px;
+      padding: 26px 0;
+      border-top: 1px solid var(--line);
+    }
+    .steps .step:last-child { border-bottom: 1px solid var(--line); }
+    .step .num {
+      font-family: "Bodoni Moda", serif;
+      font-weight: 600;
+      font-size: 30px;
+      line-height: 0.95;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(212, 175, 55, 0.6);
+      padding-top: 2px;
+    }
+    .step h3 {
+      font-family: "Hahmlet", serif;
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      color: #FFF;
+      letter-spacing: -0.02em;
+    }
+    .step h3 small {
+      display: block;
+      font-family: "Bodoni Moda", serif;
+      font-size: 9.5px;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      margin-bottom: 7px;
+      font-weight: 600;
+    }
+    .step p { font-size: 14.5px; color: var(--text-sub); margin: 0 0 12px; line-height: 1.75; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chips span {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-sub);
+      border: 1px solid rgba(212, 175, 55, 0.24);
+      border-radius: 999px;
+      padding: 4px 11px;
+      letter-spacing: 0.01em;
+    }
+    .step-note {
+      margin: 26px 0 0;
+      font-size: 13.5px;
+      color: var(--text-mute);
+      padding: 16px 18px;
+      border-left: 2px solid var(--line-gold);
+      background: rgba(255, 255, 255, 0.02);
+      line-height: 1.75;
+    }
+    @media (min-width: 880px) {
+      .steps { grid-template-columns: 1fr 1fr; column-gap: 52px; }
+      .steps .step:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+      .step { padding: 32px 0; grid-template-columns: 56px 1fr; }
+      .step .num { font-size: 38px; }
+      .step h3 { font-size: 19.5px; }
+      .step p { font-size: 15px; }
+    }
+
+    /* ---------- faq ---------- */
     .faq { border-top: 1px solid var(--line); }
     details { border-bottom: 1px solid var(--line); }
     summary {
@@ -266,218 +630,374 @@
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      gap: 16px;
-      padding: 19px 0;
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--ink);
-      word-break: keep-all;
+      gap: 18px;
+      padding: 22px 2px;
+      font-family: "Hahmlet", serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #FFF;
+      letter-spacing: -0.015em;
     }
     summary::-webkit-details-marker { display: none; }
     summary .q { flex: 1; }
     summary .mark {
-      font-family: "Bodoni Moda", serif;
-      font-size: 19px;
-      line-height: 1.3;
-      color: var(--gold-text);
+      position: relative;
+      width: 14px;
+      height: 14px;
       flex-shrink: 0;
-      transition: transform 0.2s ease;
+      margin-top: 6px;
     }
-    details[open] summary .mark { transform: rotate(45deg); }
+    summary .mark::before,
+    summary .mark::after {
+      content: "";
+      position: absolute;
+      background: var(--gold);
+      transition: transform 0.22s ease, opacity 0.22s ease;
+    }
+    summary .mark::before { left: 0; top: 6.5px; width: 14px; height: 1px; }
+    summary .mark::after { left: 6.5px; top: 0; width: 1px; height: 14px; }
+    details[open] summary .mark::after { transform: rotate(90deg); opacity: 0; }
+    details[open] summary .q { color: var(--gold-pale); }
     .a {
       margin: 0;
-      padding: 0 0 21px;
-      font-size: 16px;
-      color: var(--body);
-      max-width: 38em;
-      word-break: keep-all;
+      padding: 0 2px 24px;
+      font-size: 14.5px;
+      color: var(--text-sub);
+      line-height: 1.85;
+      max-width: 44em;
     }
-    @media (min-width: 720px) {
-      summary { font-size: 18px; padding: 22px 0; }
-      .a { font-size: 16.5px; padding-bottom: 24px; }
+    @media (min-width: 880px) {
+      summary { font-size: 17.5px; padding: 26px 2px; }
+      .a { font-size: 15px; padding-bottom: 28px; }
     }
 
-    /* Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
+    /* ---------- final cta ---------- */
+    .cta-band {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line-gold);
+      border-radius: 4px;
+      background: var(--bg-deep);
     }
-    .contact-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 24px 22px;
-      display: flex;
-      flex-direction: column;
+    .cta-band .bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 72% 42%;
+      opacity: 0.62;
     }
-    .contact-card.recommended { border-color: #D9C39C; }
-    .tag {
-      font-family: "Bodoni Moda", serif;
-      font-size: 11px;
+    .cta-band::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(12, 10, 8, 0.96) 0%, rgba(12, 10, 8, 0.82) 46%, rgba(12, 10, 8, 0.24) 100%),
+        linear-gradient(180deg, rgba(12, 10, 8, 0.35) 0%, rgba(12, 10, 8, 0) 40%, rgba(12, 10, 8, 0.55) 100%);
+    }
+    .cta-in {
+      position: relative;
+      z-index: 2;
+      padding: clamp(38px, 6.4vw, 72px) clamp(20px, 4.4vw, 54px);
+      max-width: 660px;
+    }
+    .cta-in h2 {
+      font-family: "Hahmlet", serif;
       font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--gold-text);
-      margin-bottom: 8px;
-      text-transform: uppercase;
+      font-size: clamp(28px, 4.8vw, 46px);
+      line-height: 1.32;
+      letter-spacing: -0.035em;
+      margin: 0 0 14px;
+      color: #FFF;
     }
-    .contact-card h3 {
-      font-size: 18px;
-      margin: 0 0 8px;
-      letter-spacing: -0.01em;
-      word-break: keep-all;
+    .cta-in h2 .gold {
+      background: linear-gradient(168deg, #FBEEC2 0%, #E3C46B 45%, #C2985A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
-    .contact-card p {
-      margin: 0 0 20px;
-      font-size: 16px;
-      color: var(--body);
-      word-break: keep-all;
-      flex: 1;
-    }
-    .contact-card .btn { width: 100%; }
-    @media (min-width: 720px) {
-      .contact-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
-      .contact-card { padding: 28px 26px; }
-      .contact-card h3 { font-size: 19px; }
+    .cta-in p { font-size: 14.5px; color: var(--text-sub); margin: 0 0 26px; line-height: 1.8; max-width: 30em; }
+    .cta-btns { display: grid; gap: 10px; }
+    .cta-btns .btn { width: 100%; }
+    .cta-note { font-size: 11.5px; color: var(--text-mute); margin: 16px 0 0; letter-spacing: 0.01em; }
+    @media (min-width: 700px) {
+      .cta-btns { display: flex; flex-wrap: wrap; }
+      .cta-btns .btn { width: auto; }
     }
 
-    /* Footer */
+    /* ---------- footer ---------- */
     footer {
-      margin-top: 54px;
-      padding-top: 22px;
+      padding: 40px 0 30px;
       border-top: 1px solid var(--line);
-      font-size: 13.5px;
-      color: var(--muted);
+      margin-top: 8px;
     }
     .foot-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px 16px;
-      margin-bottom: 10px;
-      font-weight: 700;
+      gap: 8px 18px;
+      margin-bottom: 18px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-sub);
     }
-    .foot-links a:hover { color: var(--rose); }
+    .foot-links a:hover { color: var(--gold-pale); }
     .foot-brand {
-      font-family: "Bodoni Moda", "Hahmlet", serif;
-      letter-spacing: 0.05em;
-      color: var(--ink);
-      font-size: 14px;
+      font-family: "Bodoni Moda", serif;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--gold-soft);
+      margin-bottom: 8px;
     }
+    .foot-copy { font-size: 11px; color: var(--text-mute); letter-spacing: 0.02em; }
+
+    /* ---------- mobile sticky bar ---------- */
+    .mobile-bar {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 60;
+      display: flex;
+      gap: 8px;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(16, 14, 12, 0.93);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line-gold);
+    }
+    .mobile-bar .btn { flex: 1; padding: 13px 10px; font-size: 14px; border-radius: 7px; }
+    .mobile-bar .btn-ghost { flex: 0 0 auto; padding: 13px 16px; }
+    @media (min-width: 900px) { .mobile-bar { display: none; } body { padding-bottom: 40px; } }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
+  <header class="head">
+    <div class="head-in">
       <a class="brand" href="index.html" aria-label="러브지모모 공식 홈페이지">
-        <img src="assets/logo.png" alt="LOVE Zimo MO 로고" />
-        <span>LOVE Zimo MO</span>
+        <span class="mark" aria-hidden="true">O&amp;O</span>
+        <span class="brand-txt">
+          <b>ONE &amp; ONLY CLASS</b>
+          <span>ONE &amp; ON COMPANY</span>
+        </span>
       </a>
-      <nav class="nav" aria-label="메뉴">
-        <a href="index.html">공식 홈페이지</a>
-        <a href="partner.html">협업 제안</a>
+      <nav class="nav" aria-label="페이지 메뉴">
+        <a href="#instructor">강사 소개</a>
+        <a href="#weapons">3가지 무기</a>
+        <a href="#curriculum">커리큘럼</a>
+        <a href="#faq">FAQ</a>
       </nav>
+      <a class="head-cta" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">카카오톡 상담</a>
     </div>
   </header>
 
-  <main class="wrap">
-    <!-- Hero -->
+  <main>
+    <!-- 1. HERO -->
     <section class="hero">
-      <div class="badge">2027년 5월 1기 모집 · 선착순 20명 · 사전 1:1 무료 상담</div>
-      <h1>공동구매, 꼭 내가 직접 다 팔아야만 할까요?</h1>
-      <p>
-        팔로워가 없어도, 재고를 쌓아두지 않아도 시작할 수 있습니다.
-        공구 중개부터 1인 셀러 수익화까지, 나에게 맞는 시작 방법을 1:1로 안내해 드립니다.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-rose" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 바로 상담하기</a>
-        <a class="btn btn-line" href="#what-we-do">📌 하는 일 먼저 살펴보기 ↓</a>
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-head">
+            <div class="badge"><i aria-hidden="true"></i>선착순 20명 한정 · 2027년 5월 1기</div>
+            <p class="slogan">1인 셀러를 <b>공구 마스터</b>로,<br />공구 마스터를 <b>사업가</b>로!</p>
+            <h1 class="hero-title">
+              <span class="l1">원앤온리클래스</span>
+              <span class="l2">5월 1기</span>
+            </h1>
+            <p class="hero-en">ONE &amp; ONLY CLASS &middot; SEOUL &middot; 2027</p>
+            <p class="hero-lead">꽁꽁 숨겨두고 혼자만 알고 싶은,<br /><em>원앤온리클래스 강윤지 이사</em>입니다.</p>
+            <p class="hero-sub">당신의 평범함을 압도적인 매출과 비즈니스로 바꿉니다.</p>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo">
+              <img src="assets/hero_black.jpg" alt="원앤온컴퍼니 강윤지 이사 프로필" width="900" height="1705" />
+            </div>
+            <span class="hero-frame" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-cta-block">
+            <div class="hero-cta">
+              <a class="btn btn-gold" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 바로 상담하기</a>
+              <a class="btn btn-ghost" href="#curriculum">커리큘럼 먼저 보기</a>
+            </div>
+            <p class="hero-note">상담은 무료 · 사전 1:1 상담 후 5월 1기 등록</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="핵심 지표">
+        <div class="stats-in">
+          <div class="stat"><b>593+</b><span>실거래 검증 브랜드 DB</span></div>
+          <div class="stat"><b>14단계</b><span>무직원 풀자동화</span></div>
+          <div class="stat"><b>월 7~8건</b><span>1인 다건 공구 운영</span></div>
+        </div>
       </div>
     </section>
 
-    <!-- What we do -->
-    <section class="sec" id="what-we-do">
-      <div class="kicker">What We Do</div>
-      <h2>실제로 하는 일</h2>
+    <!-- 2. INSTRUCTOR -->
+    <section class="sec" id="instructor">
+      <div class="wrap">
+        <div class="inst-grid">
+          <div class="inst-photo">
+            <img src="assets/instructor.jpg" alt="아이보리 수트를 입은 강윤지 이사" width="880" height="1195" loading="lazy" />
+            <div class="inst-cap">
+              <b>강윤지</b>
+              <span>Instructor &middot; ONE &amp; ON COMPANY</span>
+            </div>
+          </div>
 
-      <div class="work-grid">
-        <article class="work">
-          <div class="work-num">01</div>
-          <h3>브랜드 × 인플루언서 공구 중개</h3>
-          <p>직접 팔지 않아도, 좋은 제품과 알맞은 인플루언서를 연결합니다.</p>
-        </article>
-        <article class="work">
-          <div class="work-num">02</div>
-          <h3>593+ 검증 브랜드 소싱 매칭</h3>
-          <p>실거래로 검증된 593곳 이상의 DB로 제안부터 입점까지 연결합니다.</p>
-        </article>
-        <article class="work">
-          <div class="work-num">03</div>
-          <h3>14단계 공구 자동화 운영</h3>
-          <p>신청서부터 송장·정산까지, 손이 가던 일을 시스템으로 줄입니다.</p>
-        </article>
-        <article class="work">
-          <div class="work-num">04</div>
-          <h3>내 공구 마켓 · 셀러 수익화</h3>
-          <p>재고 매입 없이 검증된 상품으로 마켓을 운영하는 법을 배웁니다.</p>
-        </article>
+          <div class="inst-body">
+            <p class="kicker">Instructor</p>
+            <h2 class="sec-h">안녕하세요,<br />원앤온컴퍼니<br />강윤지 이사입니다.</h2>
+            <p class="inst-p">인플루언서 공구 벤더 <b>원앤온컴퍼니</b>를 혼자 운영합니다. 브랜드 섭외부터 샘플, 송장, 정산까지 <b>14단계를 직접 자동화</b>했습니다.</p>
+            <p class="inst-p">그래서 제 수업은 이론으로 시작하지 않습니다. 이번 주에 실제로 돌아간 공구의 숫자와, 제가 직접 만든 시트로 이야기합니다.</p>
+            <p class="inst-p">1인 셀로 시작해 <b>월 7~8건을 동시에</b> 굴리는 구조까지. 제가 밟아 본 길을 그대로 보여드립니다.</p>
+            <p class="inst-quote">“화려한 겉모습보다, 내일 당장 매출이 나는 구조를 드립니다.”</p>
+            <div class="inst-sign">
+              <b>원앤온컴퍼니 이사 강윤지</b>
+              <span>@loveji.momo · @oneonly_class</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="sec">
-      <div class="kicker">FAQ</div>
-      <h2>자주 묻는 질문</h2>
+    <!-- 3. WEAPONS -->
+    <section class="sec" id="weapons">
+      <div class="wrap">
+        <p class="kicker">Why ONE &amp; ONLY</p>
+        <h2 class="sec-h">압도적인 세 가지 무기</h2>
+        <p class="sec-sub">혼자서도 굴러가는 구조를 만드는 데 필요한 건, 결국 이 세 가지입니다.</p>
 
-      <div class="faq">
-        <details>
-          <summary><span class="q">팔로워가 0명인데도 시작할 수 있나요?</span><span class="mark">+</span></summary>
-          <p class="a">네. 첫 공구 아이템 매칭부터 함께 잡습니다.</p>
-        </details>
-        <details>
-          <summary><span class="q">재고를 미리 사두고 시작해야 하나요?</span><span class="mark">+</span></summary>
-          <p class="a">아니요. 재고 매입 없이 진행하는 구조부터 안내합니다.</p>
-        </details>
-        <details>
-          <summary><span class="q">2027년 5월 1기는 어떻게 운영되나요?</span><span class="mark">+</span></summary>
-          <p class="a">5월 1기는 선착순 20명 모집이며, 사전 1:1 무료 상담 후 등록으로 이어집니다.</p>
-        </details>
-        <details>
-          <summary><span class="q">상담을 신청하면 바로 결제해야 하나요?</span><span class="mark">+</span></summary>
-          <p class="a">아니요. 무료 상담으로 본인 상황에 맞는지 먼저 확인합니다.</p>
-        </details>
+        <div class="weapons">
+          <article class="weapon">
+            <span class="no">01 · SOURCING</span>
+            <span class="metric">593+</span>
+            <h3>브랜드 소싱 DB 매칭</h3>
+            <p>실거래로 검증된 593곳 이상의 브랜드·상품 DB. 내 계정에 맞는 아이템을 바로 골라 연결하고, 섭외 메일 문구까지 그대로 드립니다.</p>
+          </article>
+          <article class="weapon">
+            <span class="no">02 · SYSTEM</span>
+            <span class="metric">14단계</span>
+            <h3>무직원 풀자동화</h3>
+            <p>신청서 접수부터 샘플 감사 메일, 승인 안내, 송장, 일일 정산, 마감 정산까지. 14단계가 시트에서 자동으로 돌아갑니다. 직원 없이도 공구는 굴러갑니다.</p>
+          </article>
+          <article class="weapon">
+            <span class="no">03 · COACHING</span>
+            <span class="metric">1:1</span>
+            <h3>밀착 코칭</h3>
+            <p>정해진 영상만 보는 클래스가 아닙니다. 내 계정과 내 상품으로 직접 세팅하고, 막히는 지점은 1:1로 잡아드립니다.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="sec">
-      <div class="kicker">Start</div>
-      <h2>1:1 상담 방법 선택하기</h2>
+    <!-- 4. CURRICULUM -->
+    <section class="sec" id="curriculum">
+      <div class="wrap">
+        <p class="kicker">Curriculum</p>
+        <h2 class="sec-h">4단계면, 내 공구가 굴러갑니다</h2>
+        <p class="sec-sub">한 단계씩 실습으로 끝내고 다음으로 넘어갑니다. 모든 단계는 내 계정과 내 상품으로 진행합니다.</p>
 
-      <div class="contact-grid">
-        <article class="contact-card recommended">
-          <div class="tag">추천</div>
-          <h3>💬 카카오톡 1:1 오픈프로필 상담</h3>
-          <p>가장 빠르게 궁금한 점을 물어보세요.</p>
-          <a class="btn btn-rose" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">카카오톡으로 상담하기</a>
-        </article>
-        <article class="contact-card">
-          <div class="tag">신청서</div>
-          <h3>📝 사전 상담 신청서 남기기</h3>
-          <p>남겨주시면 순서대로 연락드립니다.</p>
-          <a class="btn btn-line" href="index.html#inquiry">신청서 작성하기 →</a>
-        </article>
+        <div class="steps">
+          <article class="step">
+            <span class="num">01</span>
+            <div>
+              <h3><small>STEP 01 · SETUP</small>계정 셋업</h3>
+              <p>팔로워 수보다 먼저 ‘팔리는 구조’를 만듭니다. 프로필부터 링크, 신청 폼까지 한 번에 세팅합니다.</p>
+              <div class="chips"><span>프로필 구조</span><span>링크 페이지</span><span>신청 폼</span></div>
+            </div>
+          </article>
+          <article class="step">
+            <span class="num">02</span>
+            <div>
+              <h3><small>STEP 02 · SOURCING</small>소싱 &amp; 섭외</h3>
+              <p>593+ DB에서 첫 상품을 고르고, 브랜드에 직접 제안합니다. 섭외 메일은 그대로 쓰면 됩니다.</p>
+              <div class="chips"><span>상품 선별</span><span>섭외 메일</span><span>조건 협상</span></div>
+            </div>
+          </article>
+          <article class="step">
+            <span class="num">03</span>
+            <div>
+              <h3><small>STEP 03 · AUTOMATION</small>자동화 세팅</h3>
+              <p>14단계 자동화를 내 공구에 맞춰 세팅합니다. 손으로 하던 안내와 정산이 사라집니다.</p>
+              <div class="chips"><span>샘플·송장 메일</span><span>일일 정산</span><span>마감 정산</span></div>
+            </div>
+          </article>
+          <article class="step">
+            <span class="num">04</span>
+            <div>
+              <h3><small>STEP 04 · SCALE</small>다건 운영</h3>
+              <p>1건에서 7~8건으로. 일정과 마진을 설계하고, 공구가 겹쳐도 무너지지 않는 순서를 만듭니다.</p>
+              <div class="chips"><span>일정 설계</span><span>마진 계산</span><span>리스크 관리</span></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="step-note">진행 일정과 방식은 <b>1:1 상담</b>에서 지금 상황에 맞춰 안내드립니다. 5월 1기는 선착순 20명입니다.</p>
       </div>
     </section>
 
-    <footer>
+    <!-- 5. FAQ -->
+    <section class="sec" id="faq">
+      <div class="wrap">
+        <p class="kicker">FAQ</p>
+        <h2 class="sec-h">자주 묻는 질문</h2>
+        <div class="faq">
+          <details>
+            <summary><span class="q">팔로워가 0명인데도 시작할 수 있나요?</span><span class="mark" aria-hidden="true"></span></summary>
+            <p class="a">네. 첫 상품 매칭부터 함께 잡습니다. 팔로워 수보다 ‘팔리는 구조’가 먼저입니다.</p>
+          </details>
+          <details>
+            <summary><span class="q">재고를 미리 사두어야 하나요?</span><span class="mark" aria-hidden="true"></span></summary>
+            <p class="a">아니요. 재고 매입 없이 진행하는 구조부터 안내합니다.</p>
+          </details>
+          <details>
+            <summary><span class="q">직원이 없는데 혼자 운영할 수 있나요?</span><span class="mark" aria-hidden="true"></span></summary>
+            <p class="a">14단계 자동화가 그 답입니다. 신청서·샘플·송장·정산이 시트에서 자동으로 돌아갑니다.</p>
+          </details>
+          <details>
+            <summary><span class="q">상담을 신청하면 바로 결제해야 하나요?</span><span class="mark" aria-hidden="true"></span></summary>
+            <p class="a">아니요. 1:1 무료 상담으로 지금 상황에 맞는지 먼저 확인합니다. 등록 여부는 상담 후에 편하게 정하세요.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FINAL CTA -->
+    <section class="sec" id="apply">
+      <div class="wrap">
+        <div class="cta-band">
+          <img class="bg" src="assets/night_portrait.jpg" alt="" aria-hidden="true" loading="lazy" width="760" height="760" />
+          <div class="cta-in">
+            <p class="kicker">Apply</p>
+            <h2>2027년 5월 1기,<br /><span class="gold">선착순 20명.</span></h2>
+            <p>꽁꽁 숨겨둘 이유가 없어졌습니다. 궁금한 점은 지금 바로 물어보세요.</p>
+            <div class="cta-btns">
+              <a class="btn btn-gold" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 상담하기</a>
+              <a class="btn btn-ghost" href="index.html#inquiry">사전 상담 신청서 남기기</a>
+            </div>
+            <p class="cta-note">상담은 무료이며, 상담 전에 어떤 결제도 요구하지 않습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
       <div class="foot-links">
         <a href="index.html">공식 홈페이지</a>
         <a href="partner.html">인플루언서 협업</a>
+        <a href="#curriculum">커리큘럼</a>
         <a href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
       </div>
-      <div class="foot-brand">원앤온컴퍼니 · 러브지모모 · 원앤온리클래스</div>
-      <div>© 2026 ONE &amp; ON COMPANY · LOVE Zimo MO</div>
-    </footer>
-  </main>
+      <div class="foot-brand">ONE &amp; ON COMPANY · ONE &amp; ONLY CLASS</div>
+      <div class="foot-copy">원앤온컴퍼니 · 러브지모모 · 원앤온리클래스 &nbsp;|&nbsp; © 2026 ONE &amp; ON COMPANY</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-gold" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 상담</a>
+    <a class="btn btn-ghost" href="#curriculum">커리큘럼</a>
+  </div>
 </body>
 </html>

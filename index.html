@@ -3,794 +3,674 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>ATELIER LOVE Zimo MO | 러브지모모 · 원앤온리클래스</title>
-  <meta name="description" content="2027년 5월 1기 모집 · 선착순 20명. 사전 1:1 무료 상담으로 시작하는 1인 셀러 클래스. 원앤온컴퍼니 대표 러브지모모(강윤지)가 만드는 1인 셀러 클래스와 공구 파트너십. 593+ 소싱 상품 DB와 14단계 공구·정산 자동화, 원앤온리클래스·모모마켓·크리에이터샵 안내." />
+  <title>러브지모모 · 원앤온리클래스 | ONE &amp; ON COMPANY</title>
+  <meta name="description" content="1인 셀러를 공구 마스터로, 공구 마스터를 사업가로. 러브지모모의 셀렉션과 원앤온컴퍼니의 593+ 소싱 DB·14단계 자동화로 시작하는 1인 셀러 클래스. 원앤온리클래스 2027년 5월 1기 선착순 20명 · 사전 1:1 무료 상담." />
   <link rel="icon" href="assets/logo.png" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="ATELIER LOVE Zimo MO | 러브지모모 · 원앤온리클래스" />
-  <meta property="og:description" content="2027년 5월 1기 모집 · 선착순 20명 · 사전 1:1 무료 상담. 혼자서 밤새우던 공구와 콘텐츠를, 이제는 시스템으로. 러브지모모가 만드는 실전 클래스와 파트너 구조." />
-  <meta property="og:image" content="https://a01057393951-svg.github.io/lovejimomo/assets/portrait.png" />
+  <meta property="og:title" content="러브지모모 · 원앤온리클래스 | ONE &amp; ON COMPANY" />
+  <meta property="og:description" content="1인 셀러를 공구 마스터로, 공구 마스터를 사업가로. 2027년 5월 1기 선착순 20명 · 사전 1:1 무료 상담." />
+  <meta property="og:image" content="https://a01057393951-svg.github.io/lovejimomo/assets/hero_black.jpg" />
+  <meta property="og:url" content="https://a01057393951-svg.github.io/lovejimomo/" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;600;700&family=Bodoni+Moda:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700&family=Hahmlet:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
-      --bg: #FBF8F3;
-      --surface: #FFFFFF;
-      --sand: #F3ECE3;
-      --ink: #1E1815;
-      --muted: #6C5F57;
-      --line: #E6DBD0;
-      --rose: #9E424F;
-      --rose-soft: #F7EAEB;
-      --gold: #C2985A;
-      --gold-soft: #FBF3E6;
-      --espresso: #241C18;
-      --shadow: 0 14px 36px rgba(30, 24, 21, 0.06);
+      --bg: #12100E;
+      --bg-deep: #0C0A08;
+      --surface: #1E1A17;
+      --surface-2: #17130F;
+      --gold: #D4AF37;
+      --gold-soft: #C2985A;
+      --gold-pale: #F2DCA4;
+      --accent: #FF7A00;
+      --text: #FFFFFF;
+      --text-sub: #D1C7BD;
+      --text-mute: #9C8F84;
+      --line: rgba(255, 255, 255, 0.09);
+      --line-gold: rgba(212, 175, 55, 0.26);
+      --max: 1080px;
     }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #14100E;
-        --surface: #211B18;
-        --sand: #1B1613;
-        --ink: #F5EFE9;
-        --muted: #B0A39A;
-        --line: #362C27;
-        --rose: #D97A88;
-        --rose-soft: rgba(217, 122, 136, 0.14);
-        --gold: #DDB474;
-        --gold-soft: rgba(221, 180, 116, 0.12);
-        --espresso: #0D0A09;
-        --shadow: 0 16px 38px rgba(0, 0, 0, 0.42);
-      }
-    }
-
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
       background: var(--bg);
-      color: var(--ink);
+      color: var(--text);
       font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.65;
-      padding-bottom: calc(34px + env(safe-area-inset-bottom));
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: calc(30px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+      word-break: keep-all;
     }
-    img { display: block; max-width: 100%; }
     a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    ::selection { background: rgba(212, 175, 55, 0.28); }
+    .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 22px; }
 
-    /* Top Bar */
-    .header {
+    /* top banner */
+    .topbar {
+      display: block;
+      background: linear-gradient(90deg, #E3C46B, #D4AF37 55%, #C2985A);
+      color: #171208;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: -0.005em;
+      padding: 9px 14px;
+      line-height: 1.5;
+    }
+    .topbar span { opacity: 0.62; margin-left: 6px; }
+    @media (min-width: 760px) { .topbar { font-size: 12.5px; letter-spacing: 0.01em; } }
+
+    /* header */
+    .head {
       position: sticky;
       top: 0;
-      z-index: 30;
-      background: rgba(251, 248, 243, 0.9);
+      z-index: 50;
+      background: rgba(18, 16, 14, 0.84);
+      -webkit-backdrop-filter: blur(14px);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
     }
-    @media (prefers-color-scheme: dark) {
-      .header { background: rgba(20, 16, 14, 0.9); }
-    }
-    .header-inner {
-      max-width: 1060px;
+    .head-in {
+      max-width: var(--max);
       margin: 0 auto;
-      padding: 12px 18px;
+      padding: 11px 22px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
       gap: 12px;
+      min-height: 60px;
     }
-    .logo-wrap {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
-    .logo-wrap img {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      border: 1px solid var(--gold);
-      flex-shrink: 0;
-    }
-    .logo-text {
-      font-family: "Bodoni Moda", "Hahmlet", serif;
-      font-weight: 700;
-      font-size: 13.5px;
-      letter-spacing: 0.04em;
+    .brand { display: flex; align-items: center; gap: 9px; min-width: 0; flex-shrink: 0; }
+    .brand img { width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--line-gold); flex-shrink: 0; }
+    .brand b {
+      font-family: "Bodoni Moda", serif;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.13em;
       white-space: nowrap;
     }
-    .menu {
-      display: flex;
-      gap: 4px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      min-width: 0;
-    }
+    .menu { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; min-width: 0; }
     .menu::-webkit-scrollbar { display: none; }
     .menu a {
       font-size: 12px;
       font-weight: 600;
-      color: var(--muted);
-      padding: 5px 8px;
+      color: var(--text-sub);
+      padding: 6px 9px;
       border-radius: 999px;
       white-space: nowrap;
     }
-    @media (min-width: 780px) {
-      .logo-text { font-size: 15px; letter-spacing: 0.08em; }
-      .menu { gap: 6px; }
-      .menu a { font-size: 13px; padding: 6px 11px; }
+    .menu a:hover { background: rgba(212, 175, 55, 0.1); color: var(--gold-pale); }
+    .head-cta {
+      flex-shrink: 0;
+      display: none;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-gold);
+      color: var(--gold-pale);
+      background: rgba(212, 175, 55, 0.07);
+      white-space: nowrap;
     }
-    .menu a:hover { background: var(--sand); color: var(--ink); }
+    @media (min-width: 900px) {
+      .head-in { padding: 12px 26px; min-height: 70px; gap: 26px; }
+      .brand b { font-size: 13.5px; }
+      .brand img { width: 32px; height: 32px; }
+      .menu { margin-left: 0; gap: 4px; }
+      .menu a { font-size: 13px; padding: 7px 11px; }
+      .head-cta { display: inline-flex; margin-left: auto; font-size: 13px; padding: 10px 18px; }
+    }
 
-    .wrap {
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 0 18px;
-    }
-
-    /* Editorial Hero */
-    .hero {
-      padding: 26px 0 18px;
-    }
-    .hero-frame {
-      background: linear-gradient(155deg, var(--surface) 0%, var(--sand) 100%);
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      padding: 26px 20px;
-      box-shadow: var(--shadow);
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: center;
-    }
-    @media (min-width: 780px) {
-      .hero-frame {
-        grid-template-columns: 1.2fr 0.85fr;
-        padding: 46px 42px;
-        gap: 40px;
-      }
-    }
+    /* shared */
     .kicker {
       font-family: "Bodoni Moda", serif;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.3em;
       color: var(--gold);
       text-transform: uppercase;
-      margin-bottom: 10px;
-    }
-    .recruit-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.01em;
-      color: var(--rose);
-      background: var(--rose-soft);
-      border: 1px solid var(--gold);
-      border-radius: 999px;
-      padding: 7px 15px;
-      margin-bottom: 14px;
-    }
-    .recruit-badge::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--rose);
-      flex-shrink: 0;
-    }
-    @media (min-width: 780px) {
-      .recruit-badge { font-size: 13.5px; padding: 8px 18px; }
-    }
-    .hero-note {
-      margin: 12px 0 0;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--muted);
-      letter-spacing: 0.01em;
-    }
-    .hero-note strong { color: var(--gold); font-weight: 700; }
-
-    .hero h1 {
-      font-family: "Hahmlet", "Pretendard", serif;
-      font-size: 27px;
-      line-height: 1.36;
-      margin: 0 0 14px;
-      letter-spacing: -0.02em;
-    }
-    @media (min-width: 780px) {
-      .hero h1 { font-size: 36px; }
-    }
-    .hero-desc {
-      margin: 0 0 22px;
-      color: var(--muted);
-      font-size: 15px;
-    }
-    .cta-group {
+      margin: 0 0 12px;
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
       gap: 10px;
     }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 20px;
-      border-radius: 12px;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      border: 1px solid transparent;
-    }
-    .btn-rose { background: var(--rose); color: #FFFFFF; }
-    .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line); }
-
-    .portrait-card {
-      position: relative;
-      border-radius: 22px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      aspect-ratio: 4 / 5;
-      max-height: 390px;
-      margin: 0 auto;
-      width: 100%;
-    }
-    .portrait-card img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .portrait-tag {
-      position: absolute;
-      left: 14px;
-      right: 14px;
-      bottom: 14px;
-      background: rgba(30, 24, 21, 0.8);
-      backdrop-filter: blur(8px);
-      color: #FFF;
-      padding: 11px 14px;
-      border-radius: 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 12px;
-    }
-    .portrait-tag strong { color: #F2D3A0; font-size: 13px; }
-
-    /* Section Head */
-    section.sec {
-      padding: 38px 0 4px;
-    }
-    .sec-title {
-      font-family: "Hahmlet", "Pretendard", serif;
-      font-size: 23px;
-      margin: 4px 0 8px;
-    }
-    .sec-sub {
-      margin: 0 0 18px;
-      color: var(--muted);
-      font-size: 14.5px;
-    }
-
-    /* 3 Brand World */
-    .world-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-    @media (min-width: 780px) {
-      .world-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-    .world-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 20px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .world-num {
-      font-family: "Bodoni Moda", serif;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      color: var(--rose);
-      margin-bottom: 8px;
-    }
-    .world-card h3 { margin: 0 0 8px; font-size: 17.5px; }
-    .world-card p { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
-    .world-link { font-size: 13px; font-weight: 700; color: var(--rose); }
-
-    /* Interactive Route Explorer */
-    .route-tabs {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-      margin-bottom: 14px;
-      scrollbar-width: none;
-    }
-    .route-tabs::-webkit-scrollbar { display: none; }
-    .rt-btn {
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 700;
-      padding: 10px 16px;
-      border-radius: 999px;
-      white-space: nowrap;
-      cursor: pointer;
-    }
-    .rt-btn.active {
-      background: var(--rose);
-      color: #FFF;
-      border-color: var(--rose);
-    }
-
-    .route-panel {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 20px;
-      box-shadow: var(--shadow);
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-      align-items: center;
-    }
-    @media (min-width: 780px) {
-      .route-panel {
-        grid-template-columns: 0.9fr 1.1fr;
-        padding: 26px;
-      }
-    }
-    .route-img {
-      border-radius: 16px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      aspect-ratio: 1 / 1;
-    }
-    .route-img img { width: 100%; height: 100%; object-fit: cover; }
-    .badge {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 8px;
-      background: var(--gold-soft);
-      color: var(--gold);
-      margin-bottom: 10px;
-    }
-    .route-body h3 { margin: 0 0 8px; font-size: 20px; }
-    .route-body p { margin: 0 0 14px; font-size: 14px; color: var(--muted); }
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 18px;
-      display: grid;
-      gap: 8px;
-    }
-    .check-list li {
-      font-size: 13.5px;
-      padding: 9px 12px;
-      background: var(--sand);
-      border-radius: 10px;
-    }
-
-    /* System Architecture (One&On Company unique strength) */
-    .sys-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-    @media (min-width: 780px) {
-      .sys-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    .sys-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 18px 20px;
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-    }
-    .sys-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: var(--rose-soft);
-      color: var(--rose);
-      font-family: "Bodoni Moda", serif;
-      font-weight: 700;
-      font-size: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .sys-card h4 { margin: 0 0 4px; font-size: 15.5px; }
-    .sys-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
-
-    /* Founder Note */
-    .founder-box {
-      margin-top: 34px;
-      background: var(--espresso);
-      color: #F7F2EC;
-      border-radius: 24px;
-      padding: 28px 22px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 20px;
-      align-items: center;
-    }
-    @media (min-width: 780px) {
-      .founder-box {
-        grid-template-columns: 1.3fr 0.7fr;
-        padding: 36px 38px;
-      }
-    }
-    .founder-box h3 {
+    .kicker::before { content: ""; width: 20px; height: 1px; background: var(--gold); opacity: 0.7; flex-shrink: 0; }
+    h2.sec-h {
       font-family: "Hahmlet", serif;
-      font-size: 21px;
-      margin: 0 0 10px;
-      color: #F2D3A0;
+      font-weight: 700;
+      font-size: clamp(24px, 4.2vw, 38px);
+      line-height: 1.38;
+      letter-spacing: -0.03em;
+      margin: 0 0 12px;
     }
-    .founder-box p {
-      margin: 0;
-      font-size: 14.5px;
-      color: #DCD2C8;
-    }
-    .founder-metrics {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-    .fm-item {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 14px;
-      padding: 14px 12px;
+    .sec-sub { margin: 0 0 30px; color: var(--text-sub); font-size: 14.5px; line-height: 1.8; max-width: 42em; }
+    section.sec { padding: clamp(52px, 8vw, 92px) 0; }
+    section.sec + section.sec { border-top: 1px solid var(--line); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 22px; border-radius: 8px;
+      font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em;
+      border: 1px solid transparent; cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
       text-align: center;
     }
-    .fm-item strong { display: block; font-size: 20px; color: #F2D3A0; }
-    .fm-item span { font-size: 12px; color: #C5B9B0; }
+    .btn-gold {
+      background: linear-gradient(135deg, #F0D890 0%, #D9B453 46%, #B8912B 100%);
+      color: #171208;
+      box-shadow: 0 12px 28px rgba(212, 175, 55, 0.2);
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(212, 175, 55, 0.28); }
+    .btn-ghost { border-color: rgba(255, 255, 255, 0.18); color: var(--text); background: rgba(255, 255, 255, 0.03); }
+    .btn-ghost:hover { border-color: var(--line-gold); background: rgba(212, 175, 55, 0.08); }
 
-    /* Consult Form */
-    .form-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 24px;
-      padding: 22px 18px;
-      box-shadow: var(--shadow);
+    /* hero */
+    .hero { position: relative; overflow: hidden; padding: clamp(26px, 4.4vw, 44px) 0 clamp(34px, 6vw, 64px); }
+    .hero::before {
+      content: ""; position: absolute; top: -20%; right: -20%;
+      width: 74vw; height: 74vw; max-width: 920px; max-height: 920px;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.12) 0%, rgba(212, 175, 55, 0.03) 44%, transparent 68%);
+      pointer-events: none;
     }
-    @media (min-width: 780px) {
-      .form-card { padding: 30px 32px; }
+    .hero-grid {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1fr;
+      grid-template-areas: "head" "visual" "cta";
+      gap: 2px; align-items: center;
     }
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 14px;
+    .hero-head { grid-area: head; min-width: 0; }
+    .hero-visual { grid-area: visual; min-width: 0; margin: 2px 0 18px; }
+    .hero-cta-block { grid-area: cta; min-width: 0; }
+    .recruit {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-size: 11.5px; font-weight: 700; color: var(--gold-pale);
+      border: 1px solid var(--line-gold); background: rgba(212, 175, 55, 0.07);
+      border-radius: 999px; padding: 6px 13px; margin: 0 0 18px;
     }
-    @media (min-width: 780px) {
-      .form-grid { grid-template-columns: 1fr 1fr; }
-      .span-2 { grid-column: 1 / -1; }
-    }
-    label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
-    input, select, textarea {
-      width: 100%;
-      padding: 12px 13px;
-      border-radius: 12px;
-      border: 1px solid var(--line);
-      background: var(--bg);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 14px;
-    }
-    textarea { min-height: 84px; resize: vertical; }
-    .seats-note {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 4px 14px;
-      background: var(--gold-soft);
-      border: 1px solid var(--gold);
-      border-radius: 14px;
-      padding: 11px 16px;
+    .recruit i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.16); flex-shrink: 0; }
+    .hero h1 {
+      font-family: "Hahmlet", serif; font-weight: 700;
+      font-size: clamp(29px, 5vw, 50px);
+      line-height: 1.3; letter-spacing: -0.04em;
       margin: 0 0 16px;
     }
-    .seats-note .sn-main {
-      font-family: "Hahmlet", serif;
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--ink);
+    .hero h1 em {
+      font-style: normal;
+      background: linear-gradient(168deg, #FBEEC2 0%, #E3C46B 45%, #C2985A 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
     }
-    .seats-note .sn-sub {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--rose);
+    .hero-desc { margin: 0 0 22px; color: var(--text-sub); font-size: 14.5px; line-height: 1.8; max-width: 34em; }
+    .hero-desc b { color: #FFF; font-weight: 700; }
+    .hero-cta { display: grid; gap: 9px; margin-bottom: 14px; }
+    .hero-cta .btn { width: 100%; }
+    .hero-note { font-size: 11.5px; color: var(--text-mute); margin: 0; }
+    .hero-note b { color: var(--gold-pale); font-weight: 700; }
+    .portrait {
+      position: relative; width: 100%; max-width: 400px; margin-left: auto;
+      aspect-ratio: 4 / 5; overflow: hidden;
     }
-    .save-msg {
-      margin-top: 10px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--rose);
-      min-height: 18px;
+    .portrait img {
+      width: 100%; height: 100%; object-fit: cover; object-position: 50% 4%;
+      mix-blend-mode: screen; filter: contrast(1.04) saturate(1.03);
+    }
+    .portrait::after {
+      content: ""; position: absolute; inset: auto 0 0 0; height: 28%;
+      background: linear-gradient(180deg, rgba(18,16,14,0) 0%, rgba(18,16,14,0.8) 74%, var(--bg) 100%);
+      pointer-events: none;
+    }
+    .portrait-frame { position: absolute; inset: 12px -10px -10px 12px; border-right: 1px solid var(--line-gold); border-bottom: 1px solid var(--line-gold); pointer-events: none; }
+    .portrait-tag {
+      position: absolute; z-index: 2; left: 16px; right: 16px; bottom: 14px;
+      display: flex; align-items: flex-end; justify-content: space-between; gap: 10px;
+    }
+    .portrait-tag b { font-family: "Hahmlet", serif; font-size: 14px; color: #FFF; display: block; line-height: 1.5; }
+    .portrait-tag span { font-family: "Bodoni Moda", serif; font-size: 9px; letter-spacing: 0.2em; color: var(--gold-pale); display: block; margin-top: 3px; }
+    .portrait-tag .ig { font-size: 10.5px; color: var(--text-mute); white-space: nowrap; }
+    @media (min-width: 900px) {
+      .hero-grid { grid-template-columns: 1.1fr 0.9fr; grid-template-areas: "head visual" "cta visual"; column-gap: 46px; row-gap: 24px; }
+      .hero-visual { margin: 0; }
+      .portrait { max-width: none; aspect-ratio: 3 / 4; }
+      .hero-cta { display: flex; flex-wrap: wrap; }
+      .hero-cta .btn { width: auto; }
     }
 
-    footer {
-      margin-top: 40px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      text-align: center;
-      font-size: 12.5px;
-      color: var(--muted);
+    /* brand world */
+    .world-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .world {
+      position: relative;
+      background: linear-gradient(175deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--line); border-radius: 4px;
+      padding: 26px 22px 24px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+      overflow: hidden;
     }
+    .world::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212,175,55,0.5), transparent);
+      opacity: 0; transition: opacity 0.2s ease;
+    }
+    .world:hover { border-color: var(--line-gold); transform: translateY(-3px); }
+    .world:hover::before { opacity: 1; }
+    .world-num { font-family: "Bodoni Moda", serif; font-size: 10px; letter-spacing: 0.26em; color: var(--text-mute); margin-bottom: 12px; }
+    .world-top { display: flex; align-items: center; gap: 12px; }
+    .world-logo { width: 40px; height: 40px; flex-shrink: 0; opacity: 0.95; }
+    .world h3 { font-family: "Hahmlet", serif; font-size: 17px; font-weight: 700; margin: 0 0 8px; letter-spacing: -0.02em; line-height: 1.45; }
+    .world p { margin: 0; font-size: 13.5px; color: var(--text-sub); line-height: 1.75; }
+    .world-link { font-size: 12.5px; font-weight: 700; color: var(--gold-pale); align-self: flex-start; border-bottom: 1px solid rgba(212,175,55,0.35); padding-bottom: 2px; }
+    .world-link:hover { color: #FFF; border-color: #FFF; }
+    @media (min-width: 860px) { .world-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } .world { padding: 30px 26px 26px; } }
+
+    /* routes */
+    .route-tabs { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 14px; scrollbar-width: none; }
+    .route-tabs::-webkit-scrollbar { display: none; }
+    .rt-btn {
+      border: 1px solid var(--line); background: rgba(255,255,255,0.03); color: var(--text-sub);
+      font-family: inherit; font-size: 12.5px; font-weight: 700; padding: 10px 15px;
+      border-radius: 999px; white-space: nowrap; cursor: pointer; transition: all 0.16s ease;
+    }
+    .rt-btn.active { background: linear-gradient(135deg, #F0D890, #D9B453 50%, #B8912B); color: #171208; border-color: transparent; }
+    .route-panel {
+      background: linear-gradient(175deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--line); border-radius: 4px; padding: 20px;
+      display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center;
+    }
+    .route-img { border-radius: 2px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 1 / 1; }
+    .route-img img { width: 100%; height: 100%; object-fit: cover; }
+    .badge {
+      display: inline-block; font-family: "Bodoni Moda", serif;
+      font-size: 9.5px; font-weight: 600; letter-spacing: 0.22em;
+      padding: 5px 10px; border-radius: 3px;
+      background: rgba(212,175,55,0.1); color: var(--gold-pale);
+      border: 1px solid rgba(212,175,55,0.22); margin-bottom: 12px;
+    }
+    .route-body h3 { font-family: "Hahmlet", serif; font-size: 19px; font-weight: 700; margin: 0 0 9px; letter-spacing: -0.02em; line-height: 1.45; }
+    .route-body > p { margin: 0 0 14px; font-size: 14px; color: var(--text-sub); line-height: 1.75; }
+    .check-list { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 7px; }
+    .check-list li { font-size: 13px; color: var(--text-sub); padding: 9px 12px; background: rgba(255,255,255,0.035); border-left: 2px solid rgba(212,175,55,0.4); line-height: 1.6; }
+    .route-body .btn { width: 100%; }
+    @media (min-width: 860px) {
+      .route-panel { grid-template-columns: 0.78fr 1.22fr; padding: 26px; gap: 30px; }
+      .route-body .btn { width: auto; }
+    }
+
+    /* system */
+    .sys-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .sys {
+      display: flex; gap: 14px; align-items: flex-start;
+      border-top: 1px solid var(--line); padding: 20px 2px;
+    }
+    .sys-ico {
+      width: 36px; height: 36px; flex-shrink: 0; border-radius: 50%;
+      display: grid; place-items: center;
+      font-family: "Bodoni Moda", serif; font-size: 12px; font-weight: 600;
+      color: var(--gold-pale); border: 1px solid var(--line-gold);
+      background: radial-gradient(circle at 30% 20%, rgba(212,175,55,0.18), transparent 70%);
+    }
+    .sys h4 { font-family: "Hahmlet", serif; margin: 0 0 5px; font-size: 15.5px; font-weight: 700; letter-spacing: -0.015em; }
+    .sys p { margin: 0; font-size: 13.5px; color: var(--text-sub); line-height: 1.75; }
+    @media (min-width: 860px) {
+      .sys-grid { grid-template-columns: 1fr 1fr; column-gap: 44px; }
+      .sys { padding: 24px 2px; }
+      .sys h4 { font-size: 16px; }
+    }
+
+    /* founder band */
+    .founder {
+      position: relative; overflow: hidden; border: 1px solid var(--line-gold);
+      border-radius: 4px; margin-top: 34px; background: var(--bg-deep);
+    }
+    .founder .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 74% 40%; opacity: 0.55; }
+    .founder::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(12,10,8,0.96) 0%, rgba(12,10,8,0.86) 48%, rgba(12,10,8,0.3) 100%);
+    }
+    .founder-in { position: relative; z-index: 2; padding: clamp(28px, 4.6vw, 48px) clamp(20px, 4vw, 44px); display: grid; grid-template-columns: 1fr; gap: 26px; align-items: center; }
+    .founder-in h3 {
+      font-family: "Hahmlet", serif; font-size: clamp(18px, 2.4vw, 25px); font-weight: 700;
+      line-height: 1.55; letter-spacing: -0.025em; margin: 0 0 12px; color: var(--gold-pale);
+    }
+    .founder-in p { margin: 0; font-size: 14px; line-height: 1.85; color: var(--text-sub); max-width: 34em; }
+    .fm { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .fm div {
+      border: 1px solid rgba(255,255,255,0.1); border-radius: 3px; padding: 13px 10px;
+      text-align: center; background: rgba(255,255,255,0.03);
+    }
+    .fm b { display: block; font-family: "Bodoni Moda", serif; font-size: 19px; font-weight: 600; color: var(--gold-pale); line-height: 1.3; }
+    .fm span { font-size: 10.5px; color: var(--text-mute); letter-spacing: 0.02em; }
+    @media (min-width: 860px) {
+      .founder-in { grid-template-columns: 1.3fr 0.7fr; gap: 40px; }
+      .fm b { font-size: 22px; }
+      .fm span { font-size: 11.5px; }
+    }
+
+    /* inquiry form */
+    .form-card { border: 1px solid var(--line); border-radius: 4px; background: linear-gradient(175deg, var(--surface) 0%, var(--surface-2) 100%); padding: 24px 20px; }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 16px; }
+    label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 6px; color: var(--text-sub); letter-spacing: 0.01em; }
+    input, select, textarea {
+      width: 100%; padding: 12px 13px; border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.12); background: rgba(12,10,8,0.6);
+      color: var(--text); font-family: inherit; font-size: 14px;
+      transition: border-color 0.16s ease;
+    }
+    input::placeholder, textarea::placeholder { color: #6E625A; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: rgba(212,175,55,0.55); }
+    textarea { min-height: 88px; resize: vertical; }
+    .seats {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px;
+      border: 1px solid rgba(212,175,55,0.3); border-radius: 4px;
+      background: rgba(212,175,55,0.06); padding: 11px 15px; margin: 0 0 16px;
+    }
+    .seats b { font-family: "Hahmlet", serif; font-size: 14px; color: var(--gold-pale); }
+    .seats span { font-size: 11.5px; color: var(--text-sub); font-weight: 600; }
+    .save-msg { margin-top: 10px; font-size: 12.5px; font-weight: 600; color: var(--gold-pale); min-height: 18px; }
+    @media (min-width: 860px) {
+      .step-2 { grid-column: 1 / -1; }
+      .form-card { padding: 32px 34px; }
+      .form-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+    }
+
+    footer { padding: 34px 0 24px; border-top: 1px solid var(--line); margin-top: 4px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 7px 16px; margin-bottom: 14px; font-size: 12px; font-weight: 600; color: var(--text-sub); }
+    .foot-links a:hover { color: var(--gold-pale); }
+    .foot-brand { font-family: "Bodoni Moda", serif; font-size: 10.5px; letter-spacing: 0.18em; color: var(--gold-soft); margin-bottom: 6px; }
+    .foot-copy { font-size: 10.5px; color: var(--text-mute); letter-spacing: 0.02em; line-height: 1.7; }
   </style>
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <div class="logo-wrap">
-        <img src="assets/logo.png" alt="로고" />
-        <div class="logo-text">LOVE Zimo MO</div>
-      </div>
+  <a class="topbar" href="consult.html">
+    💎 원앤온리클래스 2027년 5월 1기 · 선착순 20명 모집<span>자세히 보기 →</span>
+  </a>
+
+  <header class="head">
+    <div class="head-in">
+      <a class="brand" href="index.html" aria-label="러브지모모 공식 홈페이지">
+        <img src="assets/logo.png" alt="" />
+        <b>LOVE ZIMO MO</b>
+      </a>
       <nav class="menu" aria-label="메뉴">
         <a href="#world">브랜드</a>
         <a href="#routes">성장트랙</a>
         <a href="#system">자동화</a>
-        <a href="#inquiry">문의·신청</a>
+        <a href="consult.html">원앤온리클래스</a>
+        <a href="#inquiry">문의</a>
       </nav>
+      <a class="head-cta" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 상담</a>
     </div>
   </header>
 
-  <main class="wrap">
-    <!-- Hero -->
+  <main>
+    <!-- HERO -->
     <section class="hero">
-      <div class="hero-frame">
-        <div>
-          <div class="recruit-badge">2027년 5월 1기 모집 · 선착순 20명</div>
-          <div class="kicker">ATELIER LOVE ZIMO MO · ONE &amp; ON</div>
-          <h1>내 취향이 브랜드가 되고,<br />일상이 수익으로 이어지는 시간</h1>
-          <p class="hero-desc">
-            좋은 물건을 고르는 안목이 있다면 이미 절반은 시작된 겁니다.
-            러브지모모의 큐레이션 감각과 원앤온컴퍼니의 14단계 공구 자동화 시스템으로
-            <strong>1인 셀러부터 공구 파트너까지</strong> 가장 단단하게 성장하는 길을 함께 만듭니다.
-          </p>
-          <div class="cta-group">
-            <a class="btn btn-rose" href="#inquiry">클래스 · 파트너 신청</a>
-            <a class="btn btn-ghost" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 상담</a>
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-head">
+            <div class="recruit"><i aria-hidden="true"></i>2027년 5월 1기 모집 · 선착순 20명</div>
+            <p class="kicker">Atelier LOVE ZIMO MO · ONE &amp; ON</p>
+            <h1>내 취향이 브랜드가 되고,<br />일상이 <em>수익</em>으로 이어지는 시간</h1>
+            <p class="hero-desc">
+              좋은 물건을 고르는 안목이 있다면 이미 절반은 시작된 겁니다.
+              러브지모모의 큐레이션 감각과 원앤온컴퍼니의 <b>593+ 소싱 DB·14단계 자동화</b>로
+              1인 셀러부터 공구 파트너까지 가장 단단하게 성장하는 길을 함께 만듭니다.
+            </p>
           </div>
-          <p class="hero-note"><strong>5월 1기 모집 · 선착순 20명</strong> — 사전 1:1 무료 상담으로 시작합니다.</p>
-        </div>
-        <div class="portrait-card">
-          <img src="assets/portrait.png" alt="강윤지 대표" />
-          <div class="portrait-tag">
-            <div>
-              <strong>강윤지 대표 · 러브지모모</strong><br />
-              원앤온컴퍼니 · 원앤온리클래스
+
+          <div class="hero-visual">
+            <div class="portrait">
+              <img src="assets/hero_black.jpg" alt="원앤온컴퍼니 강윤지 이사" width="900" height="1705" />
+              <div class="portrait-tag">
+                <div>
+                  <b>강윤지 이사</b>
+                  <span>ONE &amp; ON COMPANY</span>
+                </div>
+                <span class="ig">@loveji.momo</span>
+              </div>
             </div>
-            <span>@loveji.momo</span>
+            <span class="portrait-frame" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-cta-block">
+            <div class="hero-cta">
+              <a class="btn btn-gold" href="consult.html">💎 원앤온리클래스 5월 1기 보기</a>
+              <a class="btn btn-ghost" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 상담</a>
+            </div>
+            <p class="hero-note"><b>5월 1기 · 선착순 20명</b> — 사전 1:1 무료 상담으로 시작합니다.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3 Brand World -->
+    <!-- BRAND WORLD -->
     <section class="sec" id="world">
-      <div class="kicker">BRAND UNIVERSE</div>
-      <h2 class="sec-title">러브지모모의 세 가지 공간</h2>
-      <p class="sec-sub">큐레이션에서 판매, 그리고 셀러 양성까지 각 채널이 유기적으로 연결됩니다.</p>
+      <div class="wrap">
+        <p class="kicker">Brand Universe</p>
+        <h2 class="sec-h">러브지모모의 세 가지 공간</h2>
+        <p class="sec-sub">큐레이션에서 판매, 그리고 셀러 양성까지. 각 채널이 하나의 동선으로 연결됩니다.</p>
 
-      <div class="world-grid">
-        <article class="world-card">
-          <div>
-            <div class="world-num">01 · CURATION</div>
-            <h3>러브지모모 (@loveji.momo)</h3>
-            <p>일상에 스며드는 살림·뷰티 아이템을 직접 써보고 고르는 라이프스타일 셀러 브랜드입니다.</p>
-          </div>
-          <a class="world-link" href="https://cshop.naver.com/lovejimomo" target="_blank" rel="noopener">크리에이터샵 보기 →</a>
-        </article>
-        <article class="world-card">
-          <div>
-            <div class="world-num">02 · MARKET</div>
-            <h3>모모마켓 (@momo_market.official)</h3>
-            <p>검증된 인기 상품만 엄선해 합리적인 조건으로 선보이는 공식 공동구매 채널입니다.</p>
-          </div>
-          <a class="world-link" href="https://tinyurl.com/26z5krlq" target="_blank" rel="noopener">공구·협찬 신청폼 →</a>
-        </article>
-        <article class="world-card">
-          <div>
-            <div class="world-num">03 · SYSTEM</div>
-            <h3>원앤온컴퍼니 · 원앤온리클래스</h3>
-            <p>브랜드 매칭부터 샘플·송장·정산 자동화까지, 1인 셀러가 판매에만 집중할 수 있게 돕습니다.</p>
-          </div>
-          <a class="world-link" href="#inquiry">파트너·수강 문의 →</a>
-        </article>
+        <div class="world-grid">
+          <article class="world">
+            <div>
+              <div class="world-num">01 · CURATION</div>
+              <h3>러브지모모<br />@loveji.momo</h3>
+              <p>일상에 스며드는 살림·뷰티 아이템을 직접 써보고 고르는 라이프스타일 셀러 브랜드입니다.</p>
+            </div>
+            <a class="world-link" href="https://www.instagram.com/loveji.momo" target="_blank" rel="noopener">인스타그램 보기 →</a>
+          </article>
+
+          <article class="world">
+            <div>
+              <div class="world-top">
+                <img class="world-logo" src="assets/momo_heart.png" alt="모모마켓 로고" width="420" height="424" loading="lazy" />
+                <div class="world-num" style="margin:0;">02 · MARKET</div>
+              </div>
+              <h3 style="margin-top:12px;">모모마켓<br />@momo_market.official</h3>
+              <p>검증된 인기 상품만 엄선해 합리적인 조건으로 선보이는 공식 공동구매 채널입니다.</p>
+            </div>
+            <a class="world-link" href="https://tinyurl.com/26z5krlq" target="_blank" rel="noopener">공구·협찬 신청폼 →</a>
+          </article>
+
+          <article class="world">
+            <div>
+              <div class="world-num">03 · CLASS</div>
+              <h3>원앤온컴퍼니<br />원앤온리클래스</h3>
+              <p>브랜드 매칭부터 샘플·송장·정산 자동화까지. 1인 셀러가 판매에만 집중할 수 있게 돕습니다.</p>
+            </div>
+            <a class="world-link" href="consult.html">5월 1기 보기 →</a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- Interactive Growth Routes -->
+    <!-- GROWTH TRACKS -->
     <section class="sec" id="routes">
-      <div class="kicker">GROWTH TRACKS</div>
-      <h2 class="sec-title">지금 나에게 필요한 트랙 선택</h2>
-      <p class="sec-sub">목표에 따라 세 가지 방향 중 원하는 트랙을 눌러 자세히 확인해 보세요.</p>
+      <div class="wrap">
+        <p class="kicker">Growth Tracks</p>
+        <h2 class="sec-h">지금 나에게 필요한 트랙</h2>
+        <p class="sec-sub">목표에 따라 세 가지 방향 중 원하는 트랙을 눌러 확인해 보세요.</p>
 
-      <div class="route-tabs" role="tablist">
-        <button class="rt-btn active" id="rt-class" type="button" onclick="pickRoute('class')">01. 1인 셀러 클래스</button>
-        <button class="rt-btn" id="rt-partner" type="button" onclick="pickRoute('partner')">02. 공구 파트너 합류</button>
-        <button class="rt-btn" id="rt-shop" type="button" onclick="pickRoute('shop')">03. 데일리 크리에이터샵</button>
-      </div>
-
-      <div class="route-panel" id="rp-class">
-        <div class="route-img"><img src="assets/edu.png" alt="원앤온리클래스" /></div>
-        <div class="route-body">
-          <span class="badge">ONE &amp; ONLY CLASS</span>
-          <h3>팔로워보다 중요한 '팔리는 계정 구조' 완성</h3>
-          <p>인스타그램 프로필·링크 페이지·블로그를 연결해 처음 시작하는 분도 수익 동선을 바로 세팅합니다.</p>
-          <ul class="check-list">
-            <li>✓ 인스타 바이오 · 인포크링크 · 크리에이터샵 3종 세팅</li>
-            <li>✓ 릴스·스토리 전환 카피 &amp; DM 유입 템플릿 제공</li>
-            <li>✓ 내 계정에 맞는 첫 공구 아이템 매칭 피드백</li>
-          </ul>
-          <a class="btn btn-rose" href="#inquiry" onclick="setTopic('1인 셀러 클래스 신청')">이 트랙으로 신청하기</a>
+        <div class="route-tabs" role="tablist">
+          <button class="rt-btn active" id="rt-class" type="button" onclick="pickRoute('class')">01. 1인 셀러 클래스</button>
+          <button class="rt-btn" id="rt-partner" type="button" onclick="pickRoute('partner')">02. 공구 파트너 합류</button>
+          <button class="rt-btn" id="rt-shop" type="button" onclick="pickRoute('shop')">03. 데일리 크리에이터샵</button>
         </div>
-      </div>
 
-      <div class="route-panel" id="rp-partner" style="display:none;">
-        <div class="route-img"><img src="assets/partner.png" alt="공구 파트너" /></div>
-        <div class="route-body">
-          <span class="badge">VENDOR PARTNERSHIP</span>
-          <h3>소싱과 정산 부담 없이 공구만 집중하는 파트너십</h3>
-          <p>원앤온컴퍼니가 발굴한 베스트 상품과 자동화 시트를 공유해 셀러가 콘텐츠에만 집중할 수 있습니다.</p>
-          <ul class="check-list">
-            <li>✓ 593+ 소싱 DB 중 시즌별 반응 좋은 상품 우선 연결</li>
-            <li>✓ 샘플 발송 · 송장 안내 · 일일 판매 리포트 자동화</li>
-            <li>✓ 투명한 마감 정산서 및 세금계산서 체계 지원</li>
-          </ul>
-          <a class="btn btn-rose" href="#inquiry" onclick="setTopic('공구 파트너 합류')">파트너로 합류하기</a>
+        <div class="route-panel" id="rp-class">
+          <div class="route-img"><img src="assets/edu.png" alt="원앤온리클래스" loading="lazy" /></div>
+          <div class="route-body">
+            <span class="badge">ONE &amp; ONLY CLASS</span>
+            <h3>팔로워보다 중요한 ‘팔리는 계정 구조’</h3>
+            <p>프로필·링크 페이지·신청 폼을 하나의 동선으로 연결해, 처음 시작하는 분도 수익 구조를 바로 세웁니다.</p>
+            <ul class="check-list">
+              <li>인스타 바이오 · 인포크링크 · 신청 폼 3종 세팅</li>
+              <li>릴스·스토리 전환 카피 &amp; DM 유입 템플릿</li>
+              <li>내 계정에 맞는 첫 공구 아이템 매칭 피드백</li>
+            </ul>
+            <a class="btn btn-gold" href="consult.html">원앤온리클래스 5월 1기 →</a>
+          </div>
         </div>
-      </div>
 
-      <div class="route-panel" id="rp-shop" style="display:none;">
-        <div class="route-img"><img src="assets/lifestyle.png" alt="데일리 수익화" /></div>
-        <div class="route-body">
-          <span class="badge">DAILY MONETIZATION</span>
-          <h3>사업자 없이도 매일 쌓이는 제휴·쇼핑 커넥트</h3>
-          <p>공구 일정이 비는 날에도 네이버 크리에이터샵과 블로그 검색 유입으로 꾸준한 부수입을 만듭니다.</p>
-          <ul class="check-list">
-            <li>✓ 개인 계정으로 바로 시작하는 크리에이터샵 세팅</li>
-            <li>✓ 검색 노출이 잘 되는 리뷰 글 구조 &amp; 상품 선별</li>
-            <li>✓ 스토리·릴스 제휴 링크 연결 노하우 공유</li>
-          </ul>
-          <a class="btn btn-rose" href="#inquiry" onclick="setTopic('크리에이터샵 · 데일리 수익화')">데일리 수익화 상담하기</a>
+        <div class="route-panel" id="rp-partner" style="display:none;">
+          <div class="route-img"><img src="assets/partner.png" alt="공구 파트너" loading="lazy" /></div>
+          <div class="route-body">
+            <span class="badge">VENDOR PARTNERSHIP</span>
+            <h3>소싱과 정산 부담 없이, 공구만 집중</h3>
+            <p>원앤온컴퍼니가 발굴한 베스트 상품과 자동화 시트를 공유해, 셀러는 콘텐츠에만 집중합니다.</p>
+            <ul class="check-list">
+              <li>593+ 소싱 DB 중 시즌 반응 좋은 상품 우선 연결</li>
+              <li>샘플 발송 · 송장 안내 · 일일 판매 리포트 자동화</li>
+              <li>투명한 마감 정산서 및 세금계산서 체계 지원</li>
+            </ul>
+            <a class="btn btn-gold" href="index.html#inquiry" onclick="setTopic('공구 파트너 합류')">파트너로 합류하기</a>
+          </div>
+        </div>
+
+        <div class="route-panel" id="rp-shop" style="display:none;">
+          <div class="route-img"><img src="assets/lifestyle.png" alt="데일리 수익화" loading="lazy" /></div>
+          <div class="route-body">
+            <span class="badge">DAILY MONETIZATION</span>
+            <h3>공구가 비는 날에도 쌓이는 수익</h3>
+            <p>네이버 크리에이터샵과 블로그 검색 유입으로, 공구 일정이 없는 날의 부수입을 만듭니다.</p>
+            <ul class="check-list">
+              <li>개인 계정으로 바로 시작하는 크리에이터샵 세팅</li>
+              <li>검색 노출이 잘 되는 리뷰 글 구조 &amp; 상품 선별</li>
+              <li>스토리·릴스 제휴 링크 연결 노하우</li>
+            </ul>
+            <a class="btn btn-gold" href="index.html#inquiry" onclick="setTopic('크리에이터샵 · 데일리 수익화')">데일리 수익화 상담하기</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- System -->
+    <!-- SYSTEM -->
     <section class="sec" id="system">
-      <div class="kicker">WHY ONE &amp; ON</div>
-      <h2 class="sec-title">말이 아니라 시스템으로 움직입니다</h2>
-      <p class="sec-sub">원앤온컴퍼니가 직접 구축해 매일 돌리고 있는 실무 자동화 인프라입니다.</p>
+      <div class="wrap">
+        <p class="kicker">Why ONE &amp; ON</p>
+        <h2 class="sec-h">말이 아니라 시스템으로 움직입니다</h2>
+        <p class="sec-sub">원앤온컴퍼니가 직접 구축해 매일 돌리고 있는 실무 자동화 인프라입니다.</p>
 
-      <div class="sys-grid">
-        <div class="sys-card">
-          <div class="sys-icon">01</div>
-          <div>
-            <h4>14단계 공구 다이어리 자동화</h4>
-            <p>샘플 감사 메일부터 승인, 송장, 1~4일차 일일 정산, 마감 입금 확인까지 누락 없이 연결됩니다.</p>
+        <div class="sys-grid">
+          <div class="sys">
+            <div class="sys-ico">01</div>
+            <div>
+              <h4>14단계 공구 다이어리 자동화</h4>
+              <p>샘플 감사 메일부터 승인, 송장, 1~4일차 일일 정산, 마감 입금 확인까지 누락 없이 연결됩니다.</p>
+            </div>
+          </div>
+          <div class="sys">
+            <div class="sys-ico">02</div>
+            <div>
+              <h4>593+ 검증 소싱 데이터베이스</h4>
+              <p>리빙·뷰티·푸드 등 시즌별 베스트 상품과 326곳 이상의 브랜드 연락처를 확보했습니다.</p>
+            </div>
+          </div>
+          <div class="sys">
+            <div class="sys-ico">03</div>
+            <div>
+              <h4>인플루언서별 일정·마진 관리</h4>
+              <p>셀러별 전용 탭과 마진 계산기로 공구 진행 현황과 예상 수익을 한눈에 관리합니다.</p>
+            </div>
+          </div>
+          <div class="sys">
+            <div class="sys-ico">04</div>
+            <div>
+              <h4>멀티 채널 유입 설계</h4>
+              <p>인스타그램(릴스·스토리)과 네이버(블로그·크리에이터샵)를 묶어 구매 전환을 극대화합니다.</p>
+            </div>
           </div>
         </div>
-        <div class="sys-card">
-          <div class="sys-icon">02</div>
-          <div>
-            <h4>593+ 검증 소싱 데이터베이스</h4>
-            <p>리빙·뷰티·푸드 등 시즌별 베스트 셀링 상품과 326곳 이상의 브랜드 연락처를 확보했습니다.</p>
-          </div>
-        </div>
-        <div class="sys-card">
-          <div class="sys-icon">03</div>
-          <div>
-            <h4>인플루언서별 맞춤 일정·마진 관리</h4>
-            <p>셀러별 전용 탭과 마진 계산기로 공구 진행 현황과 예상 수익을 한눈에 관리합니다.</p>
-          </div>
-        </div>
-        <div class="sys-card">
-          <div class="sys-icon">04</div>
-          <div>
-            <h4>멀티 채널 유입 설계</h4>
-            <p>인스타그램(릴스·스토리)과 네이버(블로그·크리에이터샵)를 묶어 구매 전환을 극대화합니다.</p>
-          </div>
-        </div>
-      </div>
 
-      <div class="founder-box">
-        <div>
-          <h3>"혼자서 밤새며 부딪혀 본 만큼,<br />이제는 시행착오 없는 길을 드리고 싶어요."</h3>
-          <p>
-            현업 팀장으로, 또 주말에도 쉼 없이 일하며 직접 만든 시스템입니다.
-            화려한 겉모습보다 내일 당장 매출이 날 수 있는 실전 방법과 함께,
-            10명의 핵심 파트너와 월 2,800만 원 목표를 향해 나아가고 있습니다.
-          </p>
-        </div>
-        <div class="founder-metrics">
-          <div class="fm-item"><strong>593+</strong><span>소싱 상품 DB</span></div>
-          <div class="fm-item"><strong>326+</strong><span>확인 거래처</span></div>
-          <div class="fm-item"><strong>14단계</strong><span>자동화 공정</span></div>
-          <div class="fm-item"><strong>10인</strong><span>핵심 파트너</span></div>
+        <div class="founder">
+          <img class="bg" src="assets/night_portrait.jpg" alt="" aria-hidden="true" loading="lazy" width="760" height="760" />
+          <div class="founder-in">
+            <div>
+              <h3>“혼자서 밤새며 부딪혀 본 만큼,<br />이제는 시행착오 없는 길을 드리고 싶어요.”</h3>
+              <p>
+                현업에서 일하며 주말에도 쉼 없이 직접 만든 시스템입니다.
+                화려한 겉모습보다 내일 당장 매출이 날 수 있는 실전 방법을,
+                지금도 매일 공구를 돌리며 다듬고 있습니다.
+              </p>
+            </div>
+            <div class="fm">
+              <div><b>593+</b><span>소싱 상품 DB</span></div>
+              <div><b>326+</b><span>확인 거래처</span></div>
+              <div><b>14단계</b><span>자동화 공정</span></div>
+              <div><b>7~8건</b><span>동시 공구 운영</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Inquiry -->
+    <!-- INQUIRY -->
     <section class="sec" id="inquiry">
-      <div class="form-card">
-        <div class="kicker">CONTACT &amp; APPLY</div>
-        <h2 class="sec-title">2027년 5월 1기 사전 상담 및 신청</h2>
-        <div class="seats-note">
-          <span class="sn-main">2027년 5월 1기 모집 · 선착순 20명</span>
-          <span class="sn-sub">사전 1:1 무료 상담 · 상담 후 1기 등록 안내</span>
-        </div>
-        <p class="sec-sub">아래 내용을 남겨주시면 현재 상황에 맞춰 가장 빠른 시작 방법을 안내해 드립니다. 보내주신 내용은 <strong>바로 접수</strong>되며, 작성 중인 내용은 이 기기에 임시 저장됩니다. 급하신 분은 인스타그램 DM(<a href="https://www.instagram.com/loveji.momo" target="_blank" rel="noopener" style="color:inherit; font-weight:700; text-decoration:underline;">@loveji.momo</a>)도 확인합니다.</p>
+      <div class="wrap">
+        <div class="form-card">
+          <p class="kicker">Contact &amp; Apply</p>
+          <h2 class="sec-h">2027년 5월 1기 사전 상담 및 신청</h2>
+          <div class="seats">
+            <b>5월 1기 모집 · 선착순 20명</b>
+            <span>사전 1:1 무료 상담 · 상담 후 1기 등록 안내</span>
+          </div>
+          <p class="sec-sub">아래 내용을 남겨주시면 지금 상황에 맞춰 가장 빠른 시작 방법을 안내해 드립니다. 보내주신 내용은 <b style="color:#fff">바로 접수</b>되며, 작성 중인 내용은 이 기기에 임시 저장됩니다. 급하신 분은 인스타그램 DM(<a href="https://www.instagram.com/loveji.momo" target="_blank" rel="noopener" style="color:var(--gold-pale);font-weight:700;text-decoration:underline;">@loveji.momo</a>)도 확인합니다.</p>
 
-        <div class="form-grid">
-          <div>
-            <label for="c-name">이름 / 브랜드명</label>
-            <input id="c-name" type="text" placeholder="예: 김OO" />
+          <div class="form-grid">
+            <div>
+              <label for="c-name">이름 / 브랜드명</label>
+              <input id="c-name" type="text" placeholder="예: 김OO" />
+            </div>
+            <div>
+              <label for="c-insta">인스타그램 아이디</label>
+              <input id="c-insta" type="text" placeholder="예: @your_id" />
+            </div>
+            <div>
+              <label for="c-topic">신청 분야</label>
+              <select id="c-topic">
+                <option value="1인 셀러 클래스 신청">1인 셀러 클래스 신청</option>
+                <option value="공구 파트너 합류">공구 파트너 합류</option>
+                <option value="크리에이터샵 · 데일리 수익화">크리에이터샵 · 데일리 수익화</option>
+                <option value="브랜드 입점 · 협찬 문의">브랜드 입점 · 협찬 문의</option>
+              </select>
+            </div>
+            <div>
+              <label for="c-phone">연락처</label>
+              <input id="c-phone" type="text" placeholder="예: 010-0000-0000" />
+            </div>
+            <div class="step-2">
+              <label for="c-memo">현재 고민이나 남기실 말씀</label>
+              <textarea id="c-memo" placeholder="희망하시는 일정이나 궁금한 점을 편하게 적어주세요."></textarea>
+            </div>
           </div>
-          <div>
-            <label for="c-insta">인스타그램 아이디</label>
-            <input id="c-insta" type="text" placeholder="예: @your_id" />
-          </div>
-          <div>
-            <label for="c-topic">신청 분야</label>
-            <select id="c-topic">
-              <option value="1인 셀러 클래스 신청">1인 셀러 클래스 신청</option>
-              <option value="공구 파트너 합류">공구 파트너 합류</option>
-              <option value="크리에이터샵 · 데일리 수익화">크리에이터샵 · 데일리 수익화</option>
-              <option value="브랜드 입점 · 협찬 문의">브랜드 입점 · 협찬 문의</option>
-            </select>
-          </div>
-          <div>
-            <label for="c-phone">연락처</label>
-            <input id="c-phone" type="text" placeholder="예: 010-0000-0000" />
-          </div>
-          <div class="span-2">
-            <label for="c-memo">현재 고민이나 남기실 말씀</label>
-            <textarea id="c-memo" placeholder="희망하시는 일정이나 궁금한 점을 편하게 적어주세요."></textarea>
-          </div>
-        </div>
 
-        <div class="cta-group" style="margin-top:16px;">
-          <button class="btn btn-rose" type="button" id="c-submit" onclick="submitInquiry()">상담 신청 접수하기</button>
-          <a class="btn btn-ghost" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 상담</a>
-          <a class="btn btn-ghost" href="https://tinyurl.com/26z5krlq" target="_blank" rel="noopener">공구·협찬 신청폼</a>
+          <div class="hero-cta" style="margin-top:16px;">
+            <button class="btn btn-gold" type="button" id="c-submit" onclick="submitInquiry()">상담 신청 접수하기</button>
+            <a class="btn btn-ghost" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 카카오톡 1:1 상담</a>
+            <a class="btn btn-ghost" href="consult.html">💎 원앤온리클래스 안내</a>
+          </div>
+          <div class="save-msg" id="c-msg"></div>
         </div>
-        <div class="save-msg" id="c-msg"></div>
       </div>
     </section>
+  </main>
 
-    <footer>
-      <div style="margin-bottom:8px; font-weight:600;">
-        <a href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">카카오톡 1:1 상담</a> ·
-        <a href="https://link.inpock.co.kr/loveji.momo" target="_blank" rel="noopener">인포크링크</a> ·
-        <a href="https://cshop.naver.com/lovejimomo" target="_blank" rel="noopener">크리에이터샵</a> ·
+  <footer>
+    <div class="wrap">
+      <div class="foot-links">
+        <a href="consult.html">원앤온리클래스</a>
+        <a href="partner.html">인플루언서 협업</a>
+        <a href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
+        <a href="https://link.inpock.co.kr/loveji.momo" target="_blank" rel="noopener">인포크링크</a>
         <a href="https://tinyurl.com/26z5krlq" target="_blank" rel="noopener">공구·협찬 신청폼</a>
       </div>
-      <div>© 2026 ATELIER LOVE Zimo MO · ONE &amp; ONLY CLASS · ONE &amp; ON COMPANY</div>
-    </footer>
-  </main>
+      <div class="foot-brand">ATELIER LOVE ZIMO MO · ONE &amp; ONLY CLASS</div>
+      <div class="foot-copy">원앤온컴퍼니 · 러브지모모 · 원앤온리클래스 &nbsp;|&nbsp; © 2026 ONE &amp; ON COMPANY</div>
+    </div>
+  </footer>
 
   <script>
     const FORM_KEYS = ["c-name", "c-insta", "c-topic", "c-phone", "c-memo"];
@@ -834,7 +714,7 @@
     function showMsg(text, isError) {
       const msg = document.getElementById("c-msg");
       msg.textContent = text;
-      msg.style.color = isError ? "#B3261E" : "var(--rose)";
+      msg.style.color = isError ? "#FF9B8A" : "var(--gold-pale)";
     }
 
     function submitInquiry() {
