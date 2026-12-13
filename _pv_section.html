@@ -13,9 +13,10 @@
   <div class="c" style="left:800px"><iframe id="s3" src="consult.html?strip=3" width="390" height="844"></iframe></div>
   <div class="c" style="left:1200px"><iframe id="s4" src="consult.html?strip=3" width="390" height="844"></iframe></div>
   <script>
+    function hide(d){ var st=d.createElement('style'); st.textContent='html{scrollbar-width:none}html::-webkit-scrollbar{display:none}'; d.head.appendChild(st); }
     [['s1',1969],['s2',2679],['s3',3389],['s4',4099]].forEach(function(p){
       var f = document.getElementById(p[0]);
-      function go(){ var d=f.contentDocument; if(d) d.documentElement.scrollTop = p[1]; }
+      function go(){ var d=f.contentDocument; if(d){ hide(d); d.documentElement.scrollTop = p[1]; } }
       f.addEventListener('load', function(){ setTimeout(go, 400); });
       setTimeout(go, 1500);
     });

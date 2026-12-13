@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8" /><title>top</title>
+<style>body{margin:0;background:#000}iframe{border:0;display:block;background:#12100E}</style></head>
+<body>
+<div style="position:absolute;left:0;top:0"><iframe id="t" src="consult.html?top=5" width="390" height="844"></iframe></div>
+<div style="position:absolute;left:400px;top:0"><iframe id="m" src="_mini_preview.html" width="390" height="844"></iframe></div>
+<script>
+function hide(f){ try{ var d=f.contentDocument; if(!d) return; var st=d.createElement('style'); st.textContent='html{scrollbar-width:none}html::-webkit-scrollbar{display:none}'; d.head.appendChild(st);}catch(e){} }
+['t','m'].forEach(function(id){ var f=document.getElementById(id); f.addEventListener('load',function(){ hide(f); }); setTimeout(function(){hide(f);},800); });
+</script>
+</body></html>
