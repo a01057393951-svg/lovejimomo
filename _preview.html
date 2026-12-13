@@ -11,14 +11,9 @@
 </head>
 <body>
   <div class="row">
-    <div class="col"><span class="lab">mobile 390x844 top</span><iframe id="a" src="consult.html?pv=8" width="390" height="844"></iframe></div>
-    <div class="col"><span class="lab">mobile system</span><iframe id="b" src="consult.html?pv=8#system" width="390" height="844"></iframe></div>
-    <div class="col"><span class="lab">mobile pipes</span><iframe id="c" src="consult.html?pv=8" width="390" height="844"></iframe></div>
-    <div class="col"><span class="lab">mobile bridge</span><iframe id="d" src="consult.html?pv=8" width="390" height="844"></iframe></div>
-    <div class="col"><span class="lab">mobile weapons</span><iframe id="g" src="consult.html?pv=8#weapons" width="390" height="844"></iframe></div>
-  </div>
-  <div class="row" style="margin-top:10px">
-    <div class="col"><span class="lab">desktop 1440x900 top</span><iframe id="e" src="consult.html?pv=8" width="1440" height="900"></iframe></div>
+    <div class="col"><span class="lab">mobile top</span><iframe id="a" src="consult.html?pv=9" width="390" height="844"></iframe></div>
+    <div class="col"><span class="lab">system</span><iframe id="b" src="consult.html?pv=9#system" width="390" height="844"></iframe></div>
+    <div class="col"><span class="lab">pipes → bridge</span><iframe id="c" src="consult.html?pv=9" width="390" height="844"></iframe></div>
   </div>
   <script>
     function jump(id, sel, extra) {
@@ -26,14 +21,12 @@
       function go() {
         var d = f.contentDocument, el = d.querySelector(sel);
         if (!el) return;
-        var y = el.getBoundingClientRect().top + d.documentElement.scrollTop + (extra || 0);
-        d.documentElement.scrollTop = y;
+        d.documentElement.scrollTop = el.getBoundingClientRect().top + d.documentElement.scrollTop + (extra || 0);
       }
-      f.addEventListener('load', function(){ setTimeout(go, 400); });
-      go();
+      f.addEventListener('load', function(){ setTimeout(go, 500); });
+      setTimeout(go, 1200);
     }
-    jump('c', '.pipes', -60);
-    jump('d', '.bridge', -40);
+    jump('c', '.sys-sub-h', -20);
   </script>
 </body>
 </html>
