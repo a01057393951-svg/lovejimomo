@@ -201,6 +201,13 @@
       box-shadow: 0 12px 30px rgba(212, 175, 55, 0.22);
     }
     .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(212, 175, 55, 0.3); }
+    /* two-line gold CTA: keep an intentional break instead of a stray word dropping */
+    .btn.btn-2line {
+      display: block;
+      line-height: 1.4;
+      padding: 15px 20px;
+      word-break: keep-all;
+    }
     .btn-ghost {
       border-color: rgba(255, 255, 255, 0.18);
       color: var(--text);
@@ -1155,7 +1162,7 @@
             </ul>
           </div>
           <div class="bridge-act">
-            <a class="btn btn-gold" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 이 시스템으로 시작하기 · 5월 1기 1:1 상담</a>
+            <a class="btn btn-gold btn-2line" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 이 시스템으로 시작하기<br>5월 1기 1:1 상담</a>
             <p class="bridge-note">선착순 20명 한정 · 상담은 무료이며, 상담 전 결제는 없습니다.</p>
           </div>
         </div>
