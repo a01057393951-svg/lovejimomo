@@ -2,15 +2,38 @@
 <html lang="ko">
 <head><meta charset="utf-8" /><title>preview</title>
 <style>
-  body { margin:0; background:#2a2a2a; font-family: sans-serif; display:flex; gap:10px; padding:6px; }
+  body { margin:0; background:#2a2a2a; font-family: sans-serif; padding:6px; }
+  .row { display:flex; gap:10px; align-items:flex-start; }
   .col { display:flex; flex-direction:column; gap:4px; }
   .lab { color:#9f9; font-size:11px; }
   iframe { border:0; background:#12100E; display:block; }
 </style>
 </head>
 <body>
-  <div class="col"><span class="lab">mobile 390x844 top</span><iframe id="a" src="consult.html?pv=7" width="390" height="844"></iframe></div>
-  <div class="col"><span class="lab">mobile 390x844 system</span><iframe id="b" src="consult.html?pv=7#system" width="390" height="844"></iframe></div>
-  <div class="col"><span class="lab">mobile 390x844 weapons</span><iframe id="c" src="consult.html?pv=7#weapons" width="390" height="844"></iframe></div>
+  <div class="row">
+    <div class="col"><span class="lab">mobile 390x844 top</span><iframe id="a" src="consult.html?pv=8" width="390" height="844"></iframe></div>
+    <div class="col"><span class="lab">mobile system</span><iframe id="b" src="consult.html?pv=8#system" width="390" height="844"></iframe></div>
+    <div class="col"><span class="lab">mobile pipes</span><iframe id="c" src="consult.html?pv=8" width="390" height="844"></iframe></div>
+    <div class="col"><span class="lab">mobile bridge</span><iframe id="d" src="consult.html?pv=8" width="390" height="844"></iframe></div>
+    <div class="col"><span class="lab">mobile weapons</span><iframe id="g" src="consult.html?pv=8#weapons" width="390" height="844"></iframe></div>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <div class="col"><span class="lab">desktop 1440x900 top</span><iframe id="e" src="consult.html?pv=8" width="1440" height="900"></iframe></div>
+  </div>
+  <script>
+    function jump(id, sel, extra) {
+      var f = document.getElementById(id);
+      function go() {
+        var d = f.contentDocument, el = d.querySelector(sel);
+        if (!el) return;
+        var y = el.getBoundingClientRect().top + d.documentElement.scrollTop + (extra || 0);
+        d.documentElement.scrollTop = y;
+      }
+      f.addEventListener('load', function(){ setTimeout(go, 400); });
+      go();
+    }
+    jump('c', '.pipes', -60);
+    jump('d', '.bridge', -40);
+  </script>
 </body>
 </html>
