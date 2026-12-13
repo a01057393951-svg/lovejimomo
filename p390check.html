@@ -5,10 +5,25 @@
   <title>390px preview</title>
   <style>
     html, body { margin: 0; padding: 0; background: #333; }
-    iframe { width: 390px; height: 6000px; border: 0; display: block; background: #12100E; }
+    .phone { width: 390px; overflow: hidden; background: #12100E; }
+    iframe { width: 390px; border: 0; display: block; background: #12100E; }
   </style>
 </head>
 <body>
-  <iframe id="f" src="consult.html?v=499d" scrolling="no"></iframe>
+  <div class="phone" id="box"><iframe id="f" src="consult.html?v=499d" scrolling="no"></iframe></div>
+  <script>
+    var p = new URLSearchParams(location.search).get("s") || "phone";
+    var f = document.getElementById("f"), box = document.getElementById("box");
+    if (p === "phone") {
+      f.style.height = "844px";
+      box.style.height = "844px";
+      f.removeAttribute("scrolling");
+      f.src = "consult.html?v=499d#system";
+    } else {
+      f.style.height = "6000px";
+      box.style.height = "945px";
+      f.style.marginTop = "-" + parseInt(p, 10) + "px";
+    }
+  </script>
 </body>
 </html>
