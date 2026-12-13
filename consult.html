@@ -163,6 +163,7 @@
       letter-spacing: -0.025em;
       margin: 0 0 16px;
       color: #FFF;
+      text-wrap: balance;
     }
     .sec-sub {
       margin: 0 0 34px;
@@ -309,6 +310,7 @@
       margin: 0 0 12px;
       letter-spacing: -0.015em;
       max-width: 26em;
+      text-wrap: balance;
     }
     .hero-lead em { font-style: normal; color: var(--gold-pale); }
     .hero-sub {
@@ -357,6 +359,9 @@
       margin: 0;
       letter-spacing: 0.01em;
     }
+    @media (max-width: 899px) {
+      .hero-frame { display: none; }
+    }
     @media (min-width: 900px) {
       .hero-grid {
         grid-template-columns: 1.08fr 0.92fr;
@@ -396,7 +401,7 @@
     .stat:last-child { border-right: 0; }
     .stat b {
       display: block;
-      font-family: "Bodoni Moda", serif;
+      font-family: "Bodoni Moda", "Hahmlet", serif;
       font-weight: 600;
       font-size: clamp(23px, 4.2vw, 34px);
       line-height: 1.2;
@@ -431,8 +436,8 @@
       content: "";
       position: absolute;
       inset: auto 0 0 0;
-      height: 42%;
-      background: linear-gradient(180deg, rgba(12, 10, 8, 0) 0%, rgba(12, 10, 8, 0.78) 62%, rgba(12, 10, 8, 0.94) 100%);
+      height: 58%;
+      background: linear-gradient(180deg, rgba(12, 10, 8, 0) 0%, rgba(12, 10, 8, 0.55) 46%, rgba(12, 10, 8, 0.94) 86%, rgba(12, 10, 8, 0.97) 100%);
     }
     .inst-cap {
       position: absolute;
@@ -524,7 +529,7 @@
       margin-bottom: 18px;
     }
     .weapon .metric {
-      font-family: "Hahmlet", serif;
+      font-family: "Hahmlet", "Bodoni Moda", serif;
       font-weight: 700;
       font-size: clamp(30px, 4.4vw, 38px);
       line-height: 1.1;
@@ -675,30 +680,35 @@
       overflow: hidden;
       border: 1px solid var(--line-gold);
       border-radius: 4px;
-      background: var(--bg-deep);
+      background:
+        radial-gradient(130% 120% at 82% 6%, rgba(212, 175, 55, 0.13) 0%, rgba(212, 175, 55, 0.03) 42%, transparent 66%),
+        var(--bg-deep);
+      display: grid;
+      grid-template-columns: 1fr;
     }
-    .cta-band .bg {
-      position: absolute;
-      inset: 0;
+    .cta-media {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      max-height: 380px;
+    }
+    .cta-media img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: 72% 42%;
-      opacity: 0.62;
+      object-position: 50% 30%;
     }
-    .cta-band::after {
+    .cta-media::after {
       content: "";
       position: absolute;
       inset: 0;
-      background:
-        linear-gradient(90deg, rgba(12, 10, 8, 0.96) 0%, rgba(12, 10, 8, 0.82) 46%, rgba(12, 10, 8, 0.24) 100%),
-        linear-gradient(180deg, rgba(12, 10, 8, 0.35) 0%, rgba(12, 10, 8, 0) 40%, rgba(12, 10, 8, 0.55) 100%);
+      background: linear-gradient(180deg, rgba(12, 10, 8, 0.1) 0%, rgba(12, 10, 8, 0.28) 46%, rgba(12, 10, 8, 0.92) 92%, var(--bg-deep) 100%);
+      pointer-events: none;
     }
     .cta-in {
       position: relative;
       z-index: 2;
-      padding: clamp(38px, 6.4vw, 72px) clamp(20px, 4.4vw, 54px);
-      max-width: 660px;
+      padding: 4px 20px 30px;
     }
     .cta-in h2 {
       font-family: "Hahmlet", serif;
@@ -708,6 +718,7 @@
       letter-spacing: -0.035em;
       margin: 0 0 14px;
       color: #FFF;
+      text-wrap: balance;
     }
     .cta-in h2 .gold {
       background: linear-gradient(168deg, #FBEEC2 0%, #E3C46B 45%, #C2985A 100%);
@@ -715,13 +726,25 @@
       background-clip: text;
       color: transparent;
     }
-    .cta-in p { font-size: 14.5px; color: var(--text-sub); margin: 0 0 26px; line-height: 1.8; max-width: 30em; }
+    .cta-in p { font-size: 14.5px; color: var(--text-sub); margin: 0 0 24px; line-height: 1.8; max-width: 26em; }
     .cta-btns { display: grid; gap: 10px; }
     .cta-btns .btn { width: 100%; }
     .cta-note { font-size: 11.5px; color: var(--text-mute); margin: 16px 0 0; letter-spacing: 0.01em; }
     @media (min-width: 700px) {
       .cta-btns { display: flex; flex-wrap: wrap; }
       .cta-btns .btn { width: auto; }
+    }
+    @media (min-width: 900px) {
+      .cta-band { grid-template-columns: 1.12fr 0.88fr; align-items: stretch; }
+      .cta-media { grid-column: 2; grid-row: 1; aspect-ratio: auto; height: 100%; min-height: 380px; max-height: none; }
+      .cta-media img { object-position: 50% 26%; }
+      .cta-media::after {
+        background:
+          linear-gradient(90deg, var(--bg-deep) 0%, rgba(12, 10, 8, 0.62) 16%, rgba(12, 10, 8, 0) 54%),
+          linear-gradient(180deg, rgba(12, 10, 8, 0.5) 0%, rgba(12, 10, 8, 0) 34%, rgba(12, 10, 8, 0.55) 100%);
+      }
+      .cta-in { grid-column: 1; grid-row: 1; align-self: center; padding: 44px 20px 44px 46px; }
+      .cta-in h2 { font-size: 44px; }
     }
 
     /* ---------- footer ---------- */
@@ -762,8 +785,8 @@
       backdrop-filter: blur(12px);
       border-top: 1px solid var(--line-gold);
     }
-    .mobile-bar .btn { flex: 1; padding: 13px 10px; font-size: 14px; border-radius: 7px; }
-    .mobile-bar .btn-ghost { flex: 0 0 auto; padding: 13px 16px; }
+    .mobile-bar .btn { flex: 1; padding: 12px 10px; font-size: 13.5px; border-radius: 7px; }
+    .mobile-bar .btn-ghost { flex: 0 0 auto; padding: 12px 15px; }
     @media (min-width: 900px) { .mobile-bar { display: none; } body { padding-bottom: 40px; } }
   </style>
 </head>
@@ -964,7 +987,9 @@
     <section class="sec" id="apply">
       <div class="wrap">
         <div class="cta-band">
-          <img class="bg" src="assets/night_portrait.jpg?v=2" alt="" aria-hidden="true" loading="lazy" width="760" height="760" />
+          <div class="cta-media">
+            <img src="assets/night_portrait.jpg?v=2" alt="밤하늘을 배경으로 한 강윤지 이사" loading="lazy" width="760" height="760" />
+          </div>
           <div class="cta-in">
             <p class="kicker">Apply</p>
             <h2>2027년 5월 1기,<br /><span class="gold">선착순 20명.</span></h2>
