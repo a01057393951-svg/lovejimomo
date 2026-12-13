@@ -8,12 +8,12 @@
 </style>
 </head>
 <body>
-  <div class="c" style="left:0px"><iframe id="s1" src="consult.html?strip=2" width="390" height="844"></iframe></div>
-  <div class="c" style="left:400px"><iframe id="s2" src="consult.html?strip=2" width="390" height="844"></iframe></div>
-  <div class="c" style="left:800px"><iframe id="s3" src="consult.html?strip=2" width="390" height="844"></iframe></div>
-  <div class="c" style="left:1200px"><iframe id="s4" src="consult.html?strip=2" width="390" height="844"></iframe></div>
+  <div class="c" style="left:0px"><iframe id="s1" src="consult.html?strip=3" width="390" height="844"></iframe></div>
+  <div class="c" style="left:400px"><iframe id="s2" src="consult.html?strip=3" width="390" height="844"></iframe></div>
+  <div class="c" style="left:800px"><iframe id="s3" src="consult.html?strip=3" width="390" height="844"></iframe></div>
+  <div class="c" style="left:1200px"><iframe id="s4" src="consult.html?strip=3" width="390" height="844"></iframe></div>
   <script>
-    [['s1',2003],['s2',2721],['s3',3439],['s4',4157]].forEach(function(p){
+    [['s1',1969],['s2',2679],['s3',3389],['s4',4099]].forEach(function(p){
       var f = document.getElementById(p[0]);
       function go(){ var d=f.contentDocument; if(d) d.documentElement.scrollTop = p[1]; }
       f.addEventListener('load', function(){ setTimeout(go, 400); });
