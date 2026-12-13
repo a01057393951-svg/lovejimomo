@@ -98,6 +98,11 @@
       white-space: nowrap;
     }
     .nav a:hover { color: var(--rose); }
+    @media (max-width: 380px) {
+      .header-inner { padding: 12px 14px; gap: 8px; }
+      .brand span { font-size: 12px; letter-spacing: 0; }
+      .nav a { font-size: 12.2px; padding: 5px 5px; }
+    }
     @media (min-width: 720px) {
       .brand img { width: 30px; height: 30px; }
       .brand span { font-size: 15.5px; letter-spacing: 0.07em; }
