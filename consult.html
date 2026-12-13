@@ -176,7 +176,7 @@
       line-height: 1.8;
       max-width: 40em;
     }
-    section.sec { padding: clamp(58px, 9vw, 104px) 0; }
+    section.sec { padding: clamp(58px, 9vw, 104px) 0; scroll-margin-top: 72px; }
     section.sec + section.sec { border-top: 1px solid var(--line); }
 
     /* ---------- buttons ---------- */
@@ -209,7 +209,7 @@
     .btn-ghost:hover { border-color: var(--line-gold); background: rgba(212, 175, 55, 0.08); }
 
     /* ---------- hero ---------- */
-    .hero { position: relative; overflow: hidden; padding: clamp(26px, 4.6vw, 46px) 0 0; }
+    .hero { position: relative; overflow: hidden; padding: clamp(12px, 3vw, 46px) 0 0; }
     .hero::before {
       content: "";
       position: absolute;
@@ -239,8 +239,8 @@
       z-index: 1;
       display: grid;
       grid-template-columns: 1fr;
-      grid-template-areas: "head" "visual" "cta";
-      gap: 2px;
+      grid-template-areas: "head" "visual" "sub" "cta";
+      gap: 0;
       align-items: center;
     }
     .hero-head { grid-area: head; min-width: 0; }
@@ -318,13 +318,14 @@
     }
     .hero-lead em { font-style: normal; color: var(--gold-pale); }
     .hero-sub {
+      grid-area: sub;
       font-size: 14.5px;
       color: var(--text-sub);
-      margin: 0 0 26px;
+      margin: 14px 0 0;
       max-width: 30em;
       line-height: 1.75;
     }
-    .hero-visual { position: relative; margin: 4px 0 22px; }
+    .hero-visual { position: relative; margin: 14px 0 0; }
     .hero-photo {
       position: relative;
       width: 100%;
@@ -366,17 +367,38 @@
     @media (max-width: 899px) {
       .hero-frame { display: none; }
     }
+    /* mobile first screen: title + one line + portrait together, no scroll */
+    @media (max-width: 760px) {
+      .hero { padding-top: 14px; }
+      .badge { font-size: 10.5px; padding: 5px 11px; margin-bottom: 10px; gap: 7px; }
+      .slogan { font-size: 11px; line-height: 1.55; margin-bottom: 9px; }
+      .slogan br { display: none; }
+      .hero-title { margin-bottom: 11px; }
+      .hero-title .l1 { font-size: 30px; }
+      .hero-title .l2 { font-size: 40px; }
+      .hero-en { display: none; }
+      .hero-lead { font-size: 14px; line-height: 1.65; margin: 0; }
+      .hero-visual { margin: 13px 0 0; }
+      .hero-photo { max-width: none; margin: 0 auto; aspect-ratio: 1 / 1; }
+      .hero-photo img { object-position: 50% 24%; }
+      .hero-photo::after { height: 22%; }
+      .hero-sub { font-size: 13px; margin: 15px 0 0; line-height: 1.7; }
+      .hero-cta { margin-top: 18px; }
+      .hero-cta .btn { padding: 14px 18px; font-size: 14px; }
+    }
     @media (min-width: 900px) {
       .hero-grid {
         grid-template-columns: 1.08fr 0.92fr;
-        grid-template-areas: "head visual" "cta visual";
-        grid-template-rows: auto auto;
+        grid-template-areas: "head visual" "sub visual" "cta visual";
+        grid-template-rows: auto auto auto;
         column-gap: 48px;
-        row-gap: 26px;
+        row-gap: 0;
         align-items: center;
       }
       .hero-visual { margin: 0; }
-      .hero-photo { max-width: none; aspect-ratio: 3 / 4; }
+      .hero-photo { max-width: none; margin-left: auto; margin-right: 0; aspect-ratio: 3 / 4; }
+      .hero-photo img { object-position: 50% 12%; }
+      .hero-sub { margin: 0 0 26px; }
       .hero-cta { display: flex; flex-wrap: wrap; }
       .hero-cta .btn { width: auto; }
       .hero-title { margin-bottom: 18px; }
@@ -562,6 +584,174 @@
       .weapons { grid-template-columns: repeat(3, 1fr); gap: 18px; }
       .weapon { padding: 34px 28px 30px; }
       .weapon p { font-size: 14.5px; }
+    }
+
+    /* ---------- system ---------- */
+    .sys-flow { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 30px 0 0; }
+    .sys-card {
+      position: relative;
+      background: linear-gradient(175deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 24px 22px 22px;
+    }
+    .sys-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 18px; right: 18px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+    }
+    .sys-top { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; }
+    .sys-top .idx {
+      font-family: "Bodoni Moda", serif;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(212, 175, 55, 0.68);
+      letter-spacing: 0.02em;
+    }
+    .sys-top .en {
+      font-family: "Bodoni Moda", serif;
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      color: var(--text-mute);
+      text-transform: uppercase;
+    }
+    .sys-card h3 {
+      font-family: "Hahmlet", serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #FFF;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+      line-height: 1.45;
+    }
+    .sys-card p { font-size: 14px; line-height: 1.8; color: var(--text-sub); margin: 0; }
+    .sys-out { display: flex; flex-wrap: wrap; gap: 6px; margin: 15px 0 0; padding-top: 13px; border-top: 1px dashed rgba(255, 255, 255, 0.1); }
+    .sys-out span {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gold-pale);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      border-radius: 3px;
+      padding: 3px 8px;
+      letter-spacing: 0.01em;
+    }
+    .sys-sub-h { margin: clamp(40px, 6.5vw, 62px) 0 4px; }
+    .sys-sub-h h3 {
+      font-family: "Hahmlet", serif;
+      font-weight: 700;
+      font-size: clamp(20px, 2.7vw, 27px);
+      line-height: 1.4;
+      letter-spacing: -0.025em;
+      color: #FFF;
+      margin: 0 0 8px;
+      text-wrap: balance;
+    }
+    .sys-sub-h p { font-size: 14px; line-height: 1.8; color: var(--text-sub); margin: 0; }
+    .pipes { display: grid; grid-template-columns: 1fr; margin: 4px 0 0; }
+    .pipe { display: grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 20px 0; border-top: 1px solid var(--line); }
+    .pipes .pipe:last-child { border-bottom: 1px solid var(--line); }
+    .pipe .pnum {
+      display: flex; align-items: center; justify-content: center;
+      width: 26px; height: 26px;
+      margin-top: 2px;
+      border-radius: 50%;
+      border: 1px solid var(--line-gold);
+      color: var(--gold-pale);
+      font-family: "Bodoni Moda", serif;
+      font-size: 10.5px;
+      letter-spacing: 0.04em;
+    }
+    .pipe h4 {
+      font-family: "Hahmlet", serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFF;
+      margin: 0 0 5px;
+      letter-spacing: -0.02em;
+      line-height: 1.45;
+    }
+    .pipe h4 span { color: var(--gold-pale); }
+    .pipe p { font-size: 13.5px; line-height: 1.78; color: var(--text-sub); margin: 0; }
+
+    /* system → class bridge */
+    .bridge {
+      position: relative;
+      margin: clamp(34px, 5vw, 54px) 0 0;
+      border: 1px solid var(--line-gold);
+      border-radius: 4px;
+      padding: 28px 22px;
+      background:
+        radial-gradient(120% 130% at 88% 0%, rgba(212, 175, 55, 0.15) 0%, rgba(212, 175, 55, 0.035) 44%, transparent 68%),
+        var(--bg-deep);
+    }
+    .bridge h3 {
+      font-family: "Hahmlet", serif;
+      font-weight: 700;
+      font-size: clamp(22px, 3.3vw, 31px);
+      line-height: 1.42;
+      letter-spacing: -0.03em;
+      margin: 0 0 12px;
+      color: #FFF;
+      text-wrap: balance;
+    }
+    .bridge h3 em {
+      font-style: normal;
+      background: linear-gradient(168deg, #FBEEC2 0%, #E3C46B 48%, #C2985A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .bridge .b-p { font-size: 14.5px; line-height: 1.85; color: var(--text-sub); margin: 0 0 20px; max-width: 34em; }
+    .bridge .b-p b { color: #FFF; font-weight: 700; }
+    .bridge ul { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 9px; }
+    .bridge li {
+      position: relative;
+      padding-left: 22px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #F4EEE7;
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+    }
+    .bridge li::before {
+      content: "";
+      position: absolute;
+      left: 3px; top: 7px;
+      width: 9px; height: 5px;
+      border-left: 1.5px solid var(--gold);
+      border-bottom: 1.5px solid var(--gold);
+      transform: rotate(-45deg);
+    }
+    .bridge li b { color: var(--gold-pale); }
+    .bridge .btn { width: 100%; }
+    .bridge-note { margin: 12px 0 0; font-size: 11.5px; color: var(--text-mute); letter-spacing: 0.01em; }
+    @media (min-width: 880px) {
+      .sys-flow { grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 38px; }
+      .sys-card { padding: 28px 24px 26px; }
+      .sys-card::after {
+        content: "→";
+        position: absolute;
+        top: 50%; right: -13px;
+        transform: translateY(-50%);
+        font-size: 11px;
+        color: var(--gold);
+        opacity: 0.7;
+        pointer-events: none;
+      }
+      .sys-card:last-child::after { display: none; }
+      .sys-card h3 { font-size: 19px; }
+      .sys-card p { font-size: 14.5px; }
+      .pipes { grid-template-columns: 1fr 1fr; column-gap: 44px; }
+      .pipes .pipe:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+      .pipe { padding: 24px 0; }
+      .bridge { display: grid; grid-template-columns: 1fr 320px; gap: 34px; align-items: center; padding: 38px 40px; }
+      .bridge-main { grid-column: 1; }
+      .bridge-act { grid-column: 2; }
+      .bridge .btn { width: auto; font-size: 14.5px; padding: 17px 20px; }
     }
 
     /* ---------- curriculum ---------- */
@@ -807,6 +997,7 @@
       </a>
       <nav class="nav" aria-label="페이지 메뉴">
         <a href="#instructor">강사 소개</a>
+        <a href="#system">시스템</a>
         <a href="#weapons">3가지 무기</a>
         <a href="#curriculum">커리큘럼</a>
         <a href="#faq">FAQ</a>
@@ -822,14 +1013,13 @@
         <div class="hero-grid">
           <div class="hero-head">
             <div class="badge"><i aria-hidden="true"></i>선착순 20명 한정 · 2027년 5월 1기</div>
-            <p class="slogan">1인 셀러를 <b>공구 마스터</b>로,<br />공구 마스터를 <b>사업가</b>로!</p>
+            <p class="slogan">1인 셀러를 <b>공구 마스터</b>로, <br />공구 마스터를 <b>사업가</b>로!</p>
             <h1 class="hero-title">
               <span class="l1">원앤온리클래스</span>
               <span class="l2">5월 1기</span>
             </h1>
             <p class="hero-en">ONE &amp; ONLY CLASS &middot; 2027</p>
             <p class="hero-lead">꽁꽁 숨겨두고 혼자만 알고 싶은,<br /><em>원앤온리클래스 강윤지 이사</em>입니다.</p>
-            <p class="hero-sub">당신의 평범함을 압도적인 매출과 비즈니스로 바꿉니다.</p>
           </div>
 
           <div class="hero-visual">
@@ -838,6 +1028,8 @@
             </div>
             <span class="hero-frame" aria-hidden="true"></span>
           </div>
+
+          <p class="hero-sub">당신의 평범함을 압도적인 매출과 비즈니스로 바꿉니다.</p>
 
           <div class="hero-cta-block">
             <div class="hero-cta">
@@ -886,7 +1078,90 @@
       </div>
     </section>
 
-    <!-- 3. WEAPONS -->
+    <!-- 3. SYSTEM -->
+    <section class="sec" id="system">
+      <div class="wrap">
+        <p class="kicker">The System</p>
+        <h2 class="sec-h">복잡한 운영은 빼고,<br />수익이 쌓이는 시스템만 남겼습니다.</h2>
+        <p class="sec-sub">소싱부터 일정·링크·정산까지, 1인 셀러도 회사처럼 굴러가는 3단계 자동화. 아래 세 단계가 14개 세부 업무를 대신 돌립니다.</p>
+
+        <div class="sys-flow">
+          <article class="sys-card">
+            <div class="sys-top"><span class="idx">01</span><span class="en">Smart Sourcing</span></div>
+            <h3>팔리는 상품만 골라주는 소싱</h3>
+            <p>593+ 실거래 검증 브랜드 DB 기반. 지금 내 계정에서 실제로 팔리는 상품과 셀러를 정밀하게 매칭합니다.</p>
+            <div class="sys-out"><span>상품 매칭</span><span>섭외 문구</span><span>조건 정리</span></div>
+          </article>
+          <article class="sys-card">
+            <div class="sys-top"><span class="idx">02</span><span class="en">One-Flow Link</span></div>
+            <h3>끊긴 구간 없이 이어지는 진행</h3>
+            <p>샘플 신청·협찬 발송·일정 조율·공구 링크 전달까지. 손으로 주고받던 안내를 한 줄로 이어 붙입니다.</p>
+            <div class="sys-out"><span>접수</span><span>승인</span><span>일정</span><span>링크</span></div>
+          </article>
+          <article class="sys-card">
+            <div class="sys-top"><span class="idx">03</span><span class="en">Auto Settlement</span></div>
+            <h3>계산과 발송이 알아서 되는 정산</h3>
+            <p>1~4일차 일일 현황부터 마감 총 집계·세금계산서·수익 정산까지 자동으로 계산되고, 정해진 시간에 발송됩니다.</p>
+            <div class="sys-out"><span>일일 정산서</span><span>마감 정산서</span><span>세금계산서</span></div>
+          </article>
+        </div>
+
+        <div class="sys-sub-h">
+          <h3>하나의 시스템, 네 갈래 수익</h3>
+          <p>공구 한 건이 끝나도 수익은 다음 사이클로 이어집니다. 같은 시스템으로 네 개의 수익 줄기를 만들 수 있습니다.</p>
+        </div>
+
+        <div class="pipes">
+          <article class="pipe">
+            <span class="pnum">01</span>
+            <div>
+              <h4>1인 셀러 <span>공구 수익</span></h4>
+              <p>재고도 CS도 없이, 검증된 아이템으로 내 계정에서 바로 공구를 엽니다. 첫 수익이 가장 빠른 길입니다.</p>
+            </div>
+          </article>
+          <article class="pipe">
+            <span class="pnum">02</span>
+            <div>
+              <h4>브랜드 공구 <span>중개 수익</span></h4>
+              <p>브랜드와 인플루언서 사이를 잇는 벤더 포지션. 양쪽이 원하는 조건을 맞춰 중개 수익을 만듭니다.</p>
+            </div>
+          </article>
+          <article class="pipe">
+            <span class="pnum">03</span>
+            <div>
+              <h4>브랜드 입점·앵콜 <span>반복 수익</span></h4>
+              <p>한 번 팔린 상품은 N차 앵콜로 다시 팔립니다. 반복 공구가 매달의 매출 바닥을 만들어 줍니다.</p>
+            </div>
+          </article>
+          <article class="pipe">
+            <span class="pnum">04</span>
+            <div>
+              <h4>자동화 마스터 <span>확장 수익</span></h4>
+              <p>내가 뛰지 않아도 시스템이 돌아가면, 여러 건을 동시에 운영하며 수익의 폭을 넓힐 수 있습니다.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="bridge">
+          <div class="bridge-main">
+            <p class="kicker">System → Your Account</p>
+            <h3>이 시스템, 혼자 <em>처음부터</em> 만들지 마세요.</h3>
+            <p class="b-p">593+ 브랜드 DB도, 14단계 자동화도 여기서 수년에 걸쳐 만든 자산입니다. <b>5월 1기에서는 이 시스템을 그대로 복제해 내 계정에 세팅합니다.</b> 소싱부터 정산까지, 첫 공구를 띄우는 순간까지 함께 갑니다.</p>
+            <ul>
+              <li>내 계정에 맞춘 <b>593+ 브랜드 소싱 DB</b> 세팅</li>
+              <li>신청서·샘플·송장·정산 <b>14단계 자동화</b> 세팅</li>
+              <li>첫 공구 론칭 → 일일·마감 정산까지 <b>1:1 동행</b></li>
+            </ul>
+          </div>
+          <div class="bridge-act">
+            <a class="btn btn-gold" href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">💬 이 시스템으로 시작하기 · 5월 1기 1:1 상담</a>
+            <p class="bridge-note">선착순 20명 한정 · 상담은 무료이며, 상담 전 결제는 없습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WEAPONS -->
     <section class="sec" id="weapons">
       <div class="wrap">
         <p class="kicker">Why ONE &amp; ONLY</p>
@@ -916,7 +1191,7 @@
       </div>
     </section>
 
-    <!-- 4. CURRICULUM -->
+    <!-- 5. CURRICULUM -->
     <section class="sec" id="curriculum">
       <div class="wrap">
         <p class="kicker">Curriculum</p>
@@ -962,7 +1237,7 @@
       </div>
     </section>
 
-    <!-- 5. FAQ -->
+    <!-- 6. FAQ -->
     <section class="sec" id="faq">
       <div class="wrap">
         <p class="kicker">FAQ</p>
@@ -988,7 +1263,7 @@
       </div>
     </section>
 
-    <!-- 6. FINAL CTA -->
+    <!-- 7. FINAL CTA -->
     <section class="sec" id="apply">
       <div class="wrap">
         <div class="cta-band">
@@ -1016,6 +1291,7 @@
         <a href="index.html">공식 홈페이지</a>
         <a href="partner.html">인플루언서 협업</a>
         <a href="#curriculum">커리큘럼</a>
+        <a href="#system">시스템</a>
         <a href="https://open.kakao.com/me/Lovejimomo" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
       </div>
       <div class="foot-brand">ONE &amp; ON COMPANY · ONE &amp; ONLY CLASS</div>
