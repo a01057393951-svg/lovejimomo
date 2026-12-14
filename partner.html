@@ -98,7 +98,7 @@
       background: radial-gradient(circle, rgba(212,175,55,0.12) 0%, rgba(212,175,55,0.03) 44%, transparent 68%);
       pointer-events: none;
     }
-    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; gap: 26px; align-items: center; }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; gap: 26px; align-items: center; max-width: 46em; }
     .hero h1 {
       font-family: "Hahmlet", serif; font-weight: 700;
       font-size: clamp(26px, 4.4vw, 42px); line-height: 1.36;
@@ -113,17 +113,9 @@
     .hero p b { color: #FFF; }
     .cta-row { display: grid; gap: 9px; }
     .cta-row .btn { width: 100%; }
-    .hero-img {
-      position: relative; border: 1px solid var(--line); border-radius: 2px;
-      overflow: hidden; aspect-ratio: 1 / 1; width: 100%; max-width: 360px; margin: 0 auto;
-    }
-    .hero-img img { width: 100%; height: 100%; object-fit: cover; }
-    .hero-img::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 90px rgba(12,10,8,0.55); pointer-events: none; }
     @media (min-width: 820px) {
-      .hero-grid { grid-template-columns: 1.2fr 0.8fr; gap: 44px; }
       .cta-row { display: flex; flex-wrap: wrap; }
       .cta-row .btn { width: auto; }
-      .hero-img { max-width: none; }
     }
 
     /* cards */
@@ -192,9 +184,6 @@
               <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdrE4DuQ1hmYYB4Bi04kmmF1NDa1L-lpn7R20tHPhR6WPWYrw/viewform">📝 공구 · 샘플 협업 신청하기</a>
               <a class="btn btn-ghost" href="https://open.kakao.com/me/Lovejimomo">💬 카카오톡 1:1 협업 문의</a>
             </div>
-          </div>
-          <div class="hero-img">
-            <img src="assets/partner.png" alt="모모마켓 인플루언서 파트너십" width="1254" height="1254" />
           </div>
         </div>
       </div>
