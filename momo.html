@@ -16,25 +16,24 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
-      --bg: #F6F4EF;
+      --bg-top: #F8D5C7;
+      --bg-bot: #FDECE4;
       --surface: #FFFFFF;
-      --surface-hover: #F0ECE3;
-      --navy: #0F2038;
-      --navy-soft: #1B3358;
-      --champagne: #B5924C;
-      --text: #141B26;
-      --text-sub: #4A5568;
-      --text-mute: #7A8494;
-      --line: rgba(15, 32, 56, 0.10);
-      --line-navy: rgba(15, 32, 56, 0.20);
+      --surface-hover: #FFF9F6;
+      --navy: #332422;
+      --navy-soft: #4A3532;
+      --champagne: #B5624B;
+      --text: #332422;
+      --text-sub: #6E5955;
+      --text-mute: #8E7873;
+      --line: rgba(181, 98, 75, 0.14);
+      --line-navy: rgba(181, 98, 75, 0.24);
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body { margin: 0; padding: 0; }
     body {
       min-height: 100dvh;
-      background:
-        radial-gradient(95% 45% at 50% 0%, rgba(15, 32, 56, 0.06) 0%, transparent 70%),
-        var(--bg);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
       color: var(--text);
       font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.55;
@@ -126,16 +125,16 @@
 
     .banner-card {
       width: 100%;
-      border-radius: 18px;
+      border-radius: 24px;
       overflow: hidden;
-      border: 1px solid var(--line-navy);
+      border: 1px solid var(--line);
       background: var(--surface);
-      box-shadow: 0 12px 28px rgba(15, 32, 56, 0.10);
+      box-shadow: 0 10px 26px rgba(150, 78, 56, 0.10);
       transition: transform 0.16s ease, box-shadow 0.16s ease;
     }
     .banner-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 16px 34px rgba(15, 32, 56, 0.16);
+      box-shadow: 0 14px 30px rgba(150, 78, 56, 0.15);
     }
     .banner-card img {
       width: 100%;
@@ -159,9 +158,9 @@
       margin-top: 8px;
       padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(15, 32, 56, 0.06);
+      background: #FDF3EF;
       border: 1px solid var(--line-navy);
-      color: var(--navy);
+      color: var(--champagne);
       font-size: 12px;
       font-weight: 700;
     }
@@ -173,11 +172,11 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 16px 18px;
-      border-radius: 16px;
+      padding: 16px 20px;
+      border-radius: 999px;
       border: 1px solid var(--line);
       background: var(--surface);
-      box-shadow: 0 4px 14px rgba(15, 32, 56, 0.04);
+      box-shadow: 0 4px 14px rgba(150, 78, 56, 0.06);
       transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
     }
     .link-btn:hover {
@@ -198,13 +197,13 @@
     }
 
     .link-btn.primary {
-      background: linear-gradient(135deg, #173054 0%, #0F2038 100%);
+      background: linear-gradient(135deg, #D27E65 0%, #B86149 100%);
       border-color: transparent;
-      box-shadow: 0 12px 26px rgba(15, 32, 56, 0.22);
+      box-shadow: 0 10px 24px rgba(184, 97, 73, 0.24);
     }
     .link-btn.primary:hover {
-      background: linear-gradient(135deg, #1E3D6B 0%, #142B4D 100%);
-      box-shadow: 0 16px 32px rgba(15, 32, 56, 0.28);
+      background: linear-gradient(135deg, #C87158 0%, #AA5740 100%);
+      box-shadow: 0 14px 28px rgba(184, 97, 73, 0.30);
     }
     .link-btn.primary strong { color: #FFFFFF; font-weight: 800; }
     .link-btn.primary span { color: rgba(255, 255, 255, 0.78); font-weight: 500; }
