@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>원앤온컴퍼니 × 모모마켓 | 인플루언서 공구·협찬</title>
+  <meta name="description" content="2,800여 개 엄선 공구제품 DB · A부터 Z까지 전 과정 자동화. 원앤온컴퍼니 × 모모마켓 인플루언서 협업·협찬 유입 페이지." />
+  <link rel="icon" href="assets/momo_logo.png" type="image/png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="원앤온컴퍼니 × 모모마켓 | 인플루언서 공구·협찬" />
+  <meta property="og:description" content="소싱부터 샘플·송장·정산까지 자동화. 인플루언서 공구·협찬 파트너십 안내 및 신청." />
+  <meta property="og:image" content="https://a01057393951-svg.github.io/lovejimomo/assets/partner.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Hahmlet:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #12100E;
+      --surface: #1E1A17;
+      --surface-hover: #27221D;
+      --gold: #D4AF37;
+      --gold-pale: #F2DCA4;
+      --text: #FFFFFF;
+      --text-sub: #D1C7BD;
+      --text-mute: #9C8F84;
+      --line: rgba(255, 255, 255, 0.10);
+      --line-gold: rgba(212, 175, 55, 0.34);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100dvh;
+      background:
+        radial-gradient(90% 55% at 50% 0%, rgba(212, 175, 55, 0.13) 0%, rgba(212, 175, 55, 0.02) 55%, transparent 100%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      justify-content: center;
+      padding: 36px 18px 48px;
+      word-break: keep-all;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .shell {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .avatar {
+      width: 86px;
+      height: 86px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--line-gold);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      margin-bottom: 14px;
+      background: #1A1613;
+    }
+
+    .kicker {
+      font-family: "Bodoni Moda", serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin: 0 0 6px;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: "Hahmlet", serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin: 0 0 6px;
+      text-align: center;
+    }
+
+    .bio {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      color: var(--text-sub);
+      text-align: center;
+      line-height: 1.6;
+    }
+    .bio b { color: var(--gold-pale); font-weight: 600; }
+
+    .sns-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .sns-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-sub);
+      transition: border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
+    }
+    .sns-chip:hover {
+      border-color: var(--line-gold);
+      background: rgba(212, 175, 55, 0.10);
+      color: var(--gold-pale);
+    }
+
+    .links {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-btn {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 17px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+    }
+    .link-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--line-gold);
+      background: var(--surface-hover);
+    }
+    .link-btn strong {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+    .link-btn span {
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--text-mute);
+    }
+
+    .link-btn.primary {
+      background: linear-gradient(135deg, #F0D890 0%, #D9B453 48%, #B8912B 100%);
+      border-color: transparent;
+      box-shadow: 0 12px 28px rgba(212, 175, 55, 0.22);
+    }
+    .link-btn.primary:hover {
+      box-shadow: 0 16px 34px rgba(212, 175, 55, 0.30);
+    }
+    .link-btn.primary strong { color: #171208; font-weight: 800; }
+    .link-btn.primary span { color: rgba(23, 18, 8, 0.78); font-weight: 600; }
+
+    .link-btn.highlight {
+      border-color: var(--line-gold);
+      background: linear-gradient(175deg, #241F1A 0%, #191511 100%);
+    }
+    .link-btn.highlight span { color: var(--gold-pale); opacity: 0.85; }
+
+    .foot {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-mute);
+      letter-spacing: 0.04em;
+    }
+    .foot b {
+      display: block;
+      font-family: "Bodoni Moda", serif;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      opacity: 0.8;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <img class="avatar" src="assets/momo_logo.png" alt="원앤온컴퍼니 × 모모마켓" />
+    <p class="kicker">ONE &amp; ON × MOMO MARKET</p>
+    <h1>원앤온컴퍼니 · 모모마켓</h1>
+    <p class="bio">
+      인플루언서 공구 · 협찬 파트너십<br />
+      <b>2,800여 개 엄선 DB · A부터 Z까지 전 과정 자동화</b>
+    </p>
+
+    <div class="sns-row">
+      <a class="sns-chip" href="https://www.instagram.com/momo_market.official/" target="_blank" rel="noopener">📸 @momo_market.official</a>
+      <a class="sns-chip" href="https://www.instagram.com/oneon_company/" target="_blank" rel="noopener">🏢 @oneon_company</a>
+    </div>
+
+    <div class="links">
+      <a class="link-btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdrE4DuQ1hmYYB4Bi04kmmF1NDa1L-lpn7R20tHPhR6WPWYrw/viewform">
+        <strong>📝 공구 · 협찬 샘플 신청하기</strong>
+        <span>계정과 희망 카테고리만 남기면 바로 매칭해 드려요</span>
+      </a>
+
+      <a class="link-btn highlight" href="partner.html">
+        <strong>🤝 왜 원앤온컴퍼니와 해야 할까요?</strong>
+        <span>2,800여 개 제품 DB · 6단계 자동화 · 협업 프로세스 보기</span>
+      </a>
+
+      <a class="link-btn" href="https://open.kakao.com/me/Lovejimomo">
+        <strong>💬 카카오톡 1:1 협업 · 협찬 문의</strong>
+        <span>진행 방식·단가·샘플 일정 편하게 물어보세요</span>
+      </a>
+
+      <a class="link-btn" href="https://www.instagram.com/momo_market.official/" target="_blank" rel="noopener">
+        <strong>🛍️ 모모마켓 공구 · 협찬 제품 보기</strong>
+        <span>실제 브랜드와 연결된 공구 제품 포트폴리오</span>
+      </a>
+
+      <a class="link-btn" href="mailto:a01057393951@gmail.com?subject=%5B%EC%9B%90%EC%95%A4%EC%98%A8%EC%BB%B4%ED%8D%BC%EB%8B%88%5D%20%EA%B3%B5%EA%B5%AC%C2%B7%EC%9E%85%EC%A0%90%20%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">
+        <strong>✉️ 브랜드 입점 · 비즈니스 제안</strong>
+        <span>원앤온컴퍼니 강윤지 이사</span>
+      </a>
+    </div>
+
+    <footer class="foot">
+      <b>ONE &amp; ON COMPANY</b>
+      인플루언서 공구 벤더사 · 모모마켓
+    </footer>
+  </main>
+</body>
+</html>
