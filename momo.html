@@ -123,46 +123,54 @@
       gap: 12px;
     }
 
-    .banner-card {
+    .split-card {
       width: 100%;
       border-radius: 24px;
       overflow: hidden;
       border: 1px solid var(--line);
       background: var(--surface);
       box-shadow: 0 10px 26px rgba(150, 78, 56, 0.10);
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      display: flex;
+      flex-direction: column;
     }
-    .banner-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 14px 30px rgba(150, 78, 56, 0.15);
-    }
-    .banner-card img {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-    }
-    .banner-body {
-      padding: 14px 18px 15px;
+    .split-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       text-align: center;
-      background: var(--surface);
+      padding: 18px 20px;
+      transition: background 0.16s ease;
     }
-    .banner-body strong {
-      display: block;
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--navy);
-      letter-spacing: -0.01em;
+    .split-row + .split-row {
+      border-top: 1px solid var(--line);
     }
-    .banner-pill {
+    .split-row.top-tint {
+      background: linear-gradient(180deg, #FFF5F0 0%, #FFFFFF 100%);
+    }
+    .split-row:hover {
+      background: var(--surface-hover);
+    }
+    .split-tag {
       display: inline-block;
-      margin-top: 8px;
-      padding: 6px 14px;
+      padding: 4px 11px;
       border-radius: 999px;
       background: #FDF3EF;
       border: 1px solid var(--line-navy);
       color: var(--champagne);
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 700;
+      margin-bottom: 7px;
+    }
+    .split-row strong {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+    .split-row span.sub {
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--text-sub);
     }
 
     .link-btn {
@@ -236,12 +244,18 @@
         <span>간단히 신청하시면 적합한 제품을 제안드려요</span>
       </a>
 
-      <a class="banner-card" href="partner.html">
-        <img src="assets/oneon_banner.png?v=3" alt="공구, 아직도 혼자 다 하세요? 원앤온컴퍼니" />
-        <div class="banner-body">
+      <div class="split-card">
+        <a class="split-row top-tint" href="partner.html">
+          <span class="split-tag">2,800여 개 엄선 상품 DB · A to Z 자동화</span>
           <strong>🤝 WHY 원앤온컴퍼니?</strong>
-        </div>
-      </a>
+          <span class="sub">공구, 아직도 혼자 다 하세요? 알아보기 →</span>
+        </a>
+        <a class="split-row" href="consult.html">
+          <span class="split-tag">5월 1기 선착순 20명</span>
+          <strong>🎓 원앤온리클래스 · 5월 1기</strong>
+          <span class="sub">1인 셀러 공구 자동화 세팅 과정 →</span>
+        </a>
+      </div>
 
       <a class="link-btn" href="https://open.kakao.com/me/Lovejimomo">
         <strong>💬 카카오톡 1:1 협업 문의</strong>
@@ -256,11 +270,6 @@
       <a class="link-btn" href="mailto:oneoncompany.official@gmail.com?subject=%5B%EC%9B%90%EC%95%A4%EC%98%A8%EC%BB%B4%ED%8D%BC%EB%8B%88%5D%20%EA%B3%B5%EA%B5%AC%C2%B7%EC%9E%85%EC%A0%90%20%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">
         <strong>✉️ 브랜드 입점·협업 제안</strong>
         <span>원앤온컴퍼니 강윤지 이사</span>
-      </a>
-
-      <a class="link-btn" href="consult.html">
-        <strong>🎓 원앤온리클래스 · 5월 1기</strong>
-        <span>1인 셀러 공구 자동화 세팅 과정</span>
       </a>
     </div>
 
