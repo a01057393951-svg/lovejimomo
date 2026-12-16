@@ -97,7 +97,7 @@
       font-size: 12.5px;
       letter-spacing: 0.16em;
       font-weight: 600;
-      color: #FFF;
+      color: var(--text);
       white-space: nowrap;
     }
     .brand-txt span {
@@ -166,7 +166,7 @@
       line-height: 1.38;
       letter-spacing: -0.025em;
       margin: 0 0 16px;
-      color: #FFF;
+      color: var(--text);
       text-wrap: balance;
     }
     h2.sec-h .gold-txt {
@@ -299,7 +299,7 @@
     .hero-title .l1 {
       display: block;
       font-size: clamp(35px, 8.6vw, 74px);
-      color: #FFF;
+      color: var(--text);
       letter-spacing: -0.05em;
     }
     .hero-title .l2 {
@@ -324,7 +324,7 @@
       font-weight: 600;
       font-size: clamp(16px, 2.1vw, 20px);
       line-height: 1.7;
-      color: #F4EEE7;
+      color: var(--text);
       margin: 0 0 12px;
       letter-spacing: -0.015em;
       max-width: 26em;
@@ -473,7 +473,7 @@
       padding-left: 16px;
       border-left: 2px solid rgba(212, 175, 55, 0.34);
     }
-    .inst-p b { color: #FFF; font-weight: 700; }
+    .inst-p b { color: var(--text); font-weight: 700; }
     .inst-body .inst-p:last-of-type { margin-bottom: 0; }
     .inst-quote {
       font-family: "Hahmlet", serif;
@@ -498,7 +498,7 @@
       padding: 24px 0 0;
       text-align: center;
     }
-    .inst-sign b { font-family: "Hahmlet", serif; font-size: 17px; color: #FFF; }
+    .inst-sign b { font-family: "Hahmlet", serif; font-size: 17px; color: var(--text); }
     .inst-sign span { font-size: 12px; color: var(--text-mute); letter-spacing: 0.02em; }
     @media (min-width: 900px) {
       .inst-p { font-size: 16px; }
@@ -549,7 +549,7 @@
       font-family: "Hahmlet", serif;
       font-size: 17px;
       font-weight: 700;
-      color: #FFF;
+      color: var(--text);
       margin: 0 0 10px;
       letter-spacing: -0.02em;
       line-height: 1.45;
@@ -603,13 +603,13 @@
       font-family: "Hahmlet", serif;
       font-size: 18px;
       font-weight: 700;
-      color: #FFF;
+      color: var(--text);
       margin: 0 0 8px;
       letter-spacing: -0.02em;
       line-height: 1.45;
     }
     .sys-card p { font-size: 14px; line-height: 1.8; color: var(--text-sub); margin: 0; }
-    .sys-out { display: flex; flex-wrap: wrap; gap: 6px; margin: 15px 0 0; padding-top: 13px; border-top: 1px dashed rgba(255, 255, 255, 0.1); }
+    .sys-out { display: flex; flex-wrap: wrap; gap: 6px; margin: 15px 0 0; padding-top: 13px; border-top: 1px dashed var(--line); }
     .sys-out span {
       font-size: 11px;
       font-weight: 600;
@@ -626,7 +626,7 @@
       font-size: clamp(20px, 2.7vw, 27px);
       line-height: 1.4;
       letter-spacing: -0.025em;
-      color: #FFF;
+      color: var(--text);
       margin: 0 0 8px;
       text-wrap: balance;
     }
@@ -649,7 +649,7 @@
       font-family: "Hahmlet", serif;
       font-size: 16px;
       font-weight: 700;
-      color: #FFF;
+      color: var(--text);
       margin: 0 0 5px;
       letter-spacing: -0.02em;
       line-height: 1.45;
@@ -688,7 +688,7 @@
       font-size: clamp(20px, 2.7vw, 26px);
       line-height: 1.42;
       letter-spacing: -0.03em;
-      color: #FFF;
+      color: var(--text);
       margin: 0 0 8px;
       text-wrap: balance;
     }
@@ -742,7 +742,7 @@
       font-weight: 600;
       line-height: 1.15;
       letter-spacing: -0.01em;
-      color: #FFF;
+      color: var(--text);
     }
     .sys-price-num small {
       font-family: "Hahmlet", serif;
@@ -762,7 +762,7 @@
       padding: 20px 18px 18px;
       background: var(--surface-2);
     }
-    .cmp-old { border-color: rgba(255, 255, 255, 0.12); }
+    .cmp-old { border-color: var(--line); }
     .cmp-new {
       border-color: var(--line-gold);
       background:
@@ -776,7 +776,7 @@
       font-weight: 600;
       letter-spacing: 0.22em;
       color: var(--text-mute);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid var(--line);
       border-radius: 999px;
       padding: 4px 10px;
       margin: 0 0 14px;
@@ -789,7 +789,7 @@
       font-size: clamp(22px, 3.2vw, 28px);
       line-height: 1.3;
       letter-spacing: -0.03em;
-      color: #FFF;
+      color: var(--text);
       margin: 0 0 5px;
       word-break: keep-all;
     }
@@ -803,7 +803,7 @@
       left: 0; top: 8px;
       width: 7px; height: 7px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.18);
+      background: #C9B8AC;
     }
     .cmp-new li::before { background: var(--gold); opacity: 0.85; }
     .cmp-note { margin: 14px 0 0; font-size: 11.5px; color: var(--text-mute); line-height: 1.7; }
@@ -832,7 +832,7 @@
       line-height: 1.42;
       letter-spacing: -0.03em;
       margin: 0 0 12px;
-      color: #FFF;
+      color: var(--text);
       text-wrap: balance;
     }
     .bridge h3 em {
@@ -843,14 +843,14 @@
       color: transparent;
     }
     .bridge .b-p { font-size: 14.5px; line-height: 1.85; color: var(--text-sub); margin: 0 0 20px; max-width: 34em; }
-    .bridge .b-p b { color: #FFF; font-weight: 700; }
+    .bridge .b-p b { color: var(--text); font-weight: 700; }
     .bridge ul { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 9px; }
     .bridge li {
       position: relative;
       padding-left: 22px;
       font-size: 14px;
       font-weight: 600;
-      color: #F4EEE7;
+      color: var(--text);
       line-height: 1.6;
       letter-spacing: -0.01em;
     }
@@ -918,7 +918,7 @@
       font-size: 18px;
       font-weight: 700;
       margin: 0 0 8px;
-      color: #FFF;
+      color: var(--text);
       letter-spacing: -0.02em;
     }
     .step h3 small {
@@ -947,7 +947,7 @@
       color: var(--text-mute);
       padding: 16px 18px;
       border-left: 2px solid var(--line-gold);
-      background: rgba(255, 255, 255, 0.02);
+      background: rgba(255, 122, 89, 0.05);
       line-height: 1.75;
     }
     @media (min-width: 880px) {
@@ -973,7 +973,7 @@
       font-family: "Hahmlet", serif;
       font-size: 16px;
       font-weight: 600;
-      color: #FFF;
+      color: var(--text);
       letter-spacing: -0.015em;
     }
     summary::-webkit-details-marker { display: none; }
